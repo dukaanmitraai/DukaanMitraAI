@@ -1,1 +1,194 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/><meta name="theme-color" content="#0b2463"/><meta name="description" content="DukaanMitra AI — Har Dukandar Ka AI-Powered Digital Munim. Grow your small business with smarter sales, demand and customer insights."/><link rel="manifest" href="./manifest.webmanifest"/><link rel="icon" type="image/png" href="./icons/dukaanmitra-192.png"/><link rel="apple-touch-icon" href="./icons/dukaanmitra-apple-180.png"/><title>DukaanMitra AI | Business Growth OS</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<!doctype html>
+<html lang="en" class="intro-opening">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <meta name="theme-color" content="#0b2463"/>
+  <meta name="description" content="DukaanMitra AI — Har Dukandar Ka AI-Powered Digital Munim. Grow your small business with smarter sales, demand and customer insights."/>
+  <link rel="manifest" href="./manifest.webmanifest"/>
+  <link rel="icon" type="image/png" href="./icons/dukaanmitra-192.png"/>
+  <link rel="apple-touch-icon" href="./icons/dukaanmitra-apple-180.png"/>
+  <link rel="preload" as="image" href="./assets/intro-icon.webp" fetchpriority="high"/>
+  <link rel="preload" as="image" href="./assets/intro-wordmark.webp"/>
+  <title>DukaanMitra AI | Business Growth OS</title>
+  <!-- Critical launch styles are inline so the brand appears before the React bundle. -->
+  <style id="launch-intro-styles">
+    html.intro-opening{overflow:hidden}
+    #launch-intro{
+      position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
+      overflow:hidden;isolation:isolate;
+      background:radial-gradient(ellipse at 50% 43%,#fefefe 12%,#fbfdff 50%,#eef5ff 100%);
+      color:#0b2463;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      transition:opacity .34s ease,visibility .34s ease;
+    }
+    #launch-intro::before,#launch-intro::after{
+      content:"";position:absolute;border-radius:50%;pointer-events:none;z-index:-1;
+      width:clamp(240px,52vw,680px);aspect-ratio:1;filter:blur(42px);opacity:.52;
+    }
+    #launch-intro::before{background:#dcecff;top:-40%;right:-15%}
+    #launch-intro::after{background:#dff9e9;bottom:-49%;left:-16%}
+    #launch-intro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+    .launch-content{
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      width:min(100%,540px);padding:24px;box-sizing:border-box;text-align:center;
+      transform:translateY(-12px);
+    }
+    .launch-stage{
+      position:relative;display:grid;place-items:center;
+      width:clamp(180px,54vw,258px);aspect-ratio:1;
+      margin:0 auto 22px;
+      animation:launch-stage-in .52s cubic-bezier(.22,1,.36,1) both;
+    }
+    .launch-ring{
+      position:absolute;inset:7%;border:1px solid rgba(21,96,213,.12);border-radius:50%;
+      box-shadow:inset 0 0 32px rgba(48,126,232,.035);
+    }
+    .launch-ring.outer{inset:0;border-color:rgba(25,101,219,.08)}
+    .launch-ring.inner{inset:18%;border-color:rgba(32,197,99,.12)}
+    .launch-orbit{
+      position:absolute;inset:7%;border-radius:50%;animation:launch-spin 5s linear infinite;
+    }
+    .launch-orbit.reverse{inset:0;animation-duration:7s;animation-direction:reverse}
+    .launch-orbit::after{
+      content:"";position:absolute;top:-4px;left:calc(50% - 4px);width:8px;height:8px;
+      background:#1fc667;border-radius:50%;box-shadow:0 0 15px rgba(31,198,103,.45);
+    }
+    .launch-orbit.reverse::after{
+      top:auto;bottom:-3px;width:6px;height:6px;background:#4b9fff;
+      box-shadow:0 0 12px rgba(75,159,255,.45);
+    }
+    .launch-mark{
+      position:relative;width:56%;height:73%;object-fit:contain;
+      filter:drop-shadow(0 15px 16px rgba(12,64,155,.17));
+      animation:launch-float 2.1s ease-in-out .08s infinite;
+      z-index:2;user-select:none;
+    }
+    .launch-shadow{
+      position:absolute;bottom:10%;left:32%;width:36%;height:5%;
+      background:rgba(21,87,194,.13);border-radius:50%;filter:blur(5px);
+      animation:launch-shadow 2.1s ease-in-out .08s infinite;
+    }
+    .launch-spark{
+      position:absolute;z-index:1;width:20px;height:20px;background:linear-gradient(145deg,#7dbdff,#1f71e3);
+      clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);
+      top:13%;right:12%;animation:launch-twinkle 1.8s ease-in-out infinite;
+    }
+    .launch-spark.small{
+      width:13px;height:13px;top:auto;right:auto;left:10%;bottom:23%;
+      background:#21c86b;animation-delay:.45s;
+    }
+    .launch-wordmark-wrap{
+      width:100%;max-width:410px;animation:launch-reveal .62s cubic-bezier(.22,1,.36,1) .25s both;
+    }
+    .launch-wordmark{display:block;width:100%;height:auto;mix-blend-mode:multiply;user-select:none}
+    .launch-accent{
+      margin-top:28px;width:62px;height:3px;border-radius:99px;
+      background:#e1eaf8;overflow:hidden;animation:launch-reveal .5s ease .42s both;
+    }
+    .launch-accent::before{
+      content:"";display:block;width:27px;height:100%;border-radius:99px;
+      background:linear-gradient(90deg,#1765db,#21c96b);
+      animation:launch-sweep 1.25s ease-in-out infinite;
+    }
+    .launch-action{
+      position:absolute;bottom:max(18px,env(safe-area-inset-bottom,0px));left:50%;
+      transform:translateX(-50%);border:0;background:transparent;color:#526a90;
+      padding:12px 18px;font:inherit;font-weight:600;font-size:12px;line-height:20px;
+      cursor:pointer;border-radius:10px;min-height:44px;
+    }
+    .launch-action:hover{color:#0b2463;background:#e7effa}
+    .launch-action:focus-visible{outline:2px solid #1765db;outline-offset:2px}
+    .launch-action:disabled{cursor:default;opacity:.65}
+    .launch-status{position:absolute;left:50%;bottom:max(76px,calc(env(safe-area-inset-bottom,0px) + 64px));transform:translateX(-50%);width:calc(100% - 48px);text-align:center;font-size:12px;color:#526a90}
+    .launch-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+    #launch-intro [hidden]{display:none!important}
+    @keyframes launch-stage-in{from{opacity:0;transform:translateY(14px) scale(.88)}to{opacity:1;transform:translateY(0) scale(1)}}
+    @keyframes launch-float{0%,100%{transform:translateY(3px) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+    @keyframes launch-shadow{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(.82);opacity:.45}}
+    @keyframes launch-spin{to{transform:rotate(360deg)}}
+    @keyframes launch-twinkle{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.13)}}
+    @keyframes launch-reveal{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes launch-sweep{0%{transform:translateX(-27px)}100%{transform:translateX(65px)}}
+    @media(max-width:420px){.launch-content{padding:32px}.launch-stage{margin-bottom:15px}.launch-accent{margin-top:23px}}
+    @media(max-height:440px) and (orientation:landscape){
+      .launch-content{width:min(100%,680px);padding:16px 32px;display:grid;grid-template-columns:160px 1fr;gap:12px;transform:translateY(-10px)}
+      .launch-stage{width:138px;margin:0;grid-row:span 2}
+      .launch-wordmark-wrap{align-self:end}.launch-accent{margin:8px auto 0;align-self:start}
+    }
+    @media(prefers-reduced-motion:reduce){
+      #launch-intro,#launch-intro *,#launch-intro *::before,#launch-intro *::after{animation:none!important;transition:none!important}
+    }
+  </style>
+  <noscript><style>#launch-intro{display:none}html.intro-opening{overflow:auto}</style></noscript>
+</head>
+<body>
+  <section id="launch-intro" aria-label="DukaanMitra AI introduction">
+    <div class="launch-content">
+      <div class="launch-stage" aria-hidden="true">
+        <span class="launch-ring outer"></span><span class="launch-ring"></span><span class="launch-ring inner"></span>
+        <span class="launch-orbit"></span><span class="launch-orbit reverse"></span>
+        <span class="launch-spark"></span><span class="launch-spark small"></span><span class="launch-shadow"></span>
+        <img class="launch-mark" src="./assets/intro-icon.webp" width="343" height="440" alt="" fetchpriority="high"/>
+      </div>
+      <div class="launch-wordmark-wrap">
+        <img class="launch-wordmark" src="./assets/intro-wordmark.webp" width="1100" height="256" alt="DukaanMitra AI — Har Dukandar Ka AI-Powered Digital Munim"/>
+      </div>
+      <div class="launch-accent" aria-hidden="true"></div>
+    </div>
+    <span id="launch-status" class="launch-visually-hidden" role="status" aria-live="polite">Opening DukaanMitra AI.</span>
+    <button id="launch-skip" class="launch-action" type="button">Skip intro</button>
+    <button id="launch-retry" class="launch-action" type="button" hidden>Reload app</button>
+  </section>
+  <div id="root" inert></div>
+  <noscript><p style="padding:24px;font-family:system-ui">Enable JavaScript to open DukaanMitra AI.</p></noscript>
+  <script id="launch-intro-controller">
+    (() => {
+      const overlay = document.getElementById('launch-intro');
+      const root = document.getElementById('root');
+      const skip = document.getElementById('launch-skip');
+      const retry = document.getElementById('launch-retry');
+      const status = document.getElementById('launch-status');
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const started = performance.now();
+      const minimum = reduced ? 0 : 2350;
+      let ready = false, skipped = reduced, leaving = false, timer, slowTimer;
+      const remove = () => {
+        overlay.remove();
+        root.removeAttribute('inert');
+        document.documentElement.classList.remove('intro-opening');
+      };
+      const finish = () => {
+        if (leaving || !ready) return;
+        leaving = true;
+        clearTimeout(timer);
+        clearTimeout(slowTimer);
+        if (reduced) { remove(); return; }
+        overlay.classList.add('is-leaving');
+        setTimeout(remove, 350);
+      };
+      const maybeFinish = () => {
+        if (!ready || leaving) return;
+        clearTimeout(timer);
+        const remaining = skipped ? 0 : Math.max(0, minimum - (performance.now() - started));
+        if (remaining === 0) finish();
+        else timer = setTimeout(finish, remaining);
+      };
+      window.addEventListener('dukaanmitra:ready', () => { ready = true; maybeFinish(); }, { once: true });
+      skip.addEventListener('click', () => {
+        skipped = true;
+        if (!ready) { skip.textContent = 'Opening app…'; skip.disabled = true; }
+        maybeFinish();
+      });
+      retry.addEventListener('click', () => window.location.reload());
+      slowTimer = setTimeout(() => {
+        if (ready || leaving) return;
+        status.textContent = 'The app is taking longer than usual to open.';
+        status.className = 'launch-status';
+        skip.hidden = true;
+        retry.hidden = false;
+      }, 8000);
+    })();
+  </script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

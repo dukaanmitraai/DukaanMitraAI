@@ -50,3 +50,7 @@ See [docs/BACKEND_CONTRACT.md](docs/BACKEND_CONTRACT.md).
 - Data charts calculate from entered information, not verified accounting records.
 
 Source assets: the user’s two updated DukaanMitra AI logos (`public/assets/logo-horizontal.webp` and `public/assets/logo-square.webp`), trimmed to remove external whitespace. The PWA, favicon, maskable and Apple touch icons use the original shopping-bag chatbot mark.
+
+### Animated launch intro
+
+The first document paint includes the uploaded standalone shopping-bag mark and wordmark. The branded splash floats and reveals for about 2.7 seconds (or until the React workspace mounts, if loading takes longer). Skip intro bypasses the minimum timing; reduced-motion preferences bypass motion and the minimum duration. It is not repeated on in-app route navigation. Both optimized assets are included in the versioned offline app shell.
