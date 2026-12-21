@@ -29,3 +29,25 @@ Base path: /api/v1. Use a separate backend service/repository. This is a proposa
 Models start with `src/types.ts` but backend IDs, money precision (integer paise), ownership, timestamps, validation, pagination, and audit fields must be agreed. Use authenticated sessions, enforce tenant membership/roles for every query, validate all inputs server-side, verify payment signatures and idempotency, limit request rates, implement real subscription enforcement and data deletion. Prefer secure HttpOnly cookies for browser auth with CSRF protections, or an appropriately secured token architecture; never store privileged tokens or private API keys in VITE_* variables. Allow the exact frontend origin in CORS. Return structured errors with a stable code and human-readable message. Do not enable live data until security, privacy, backup and restore testing is complete.
 
 For offline sync, use a durable local outbox with idempotency keys, version/conflict resolution and authenticated writes. Current localStorage demo is not a synchronization mechanism.
+
+## v2 operations (proposed extensions)
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET/POST | /transactions | Atomic sale/purchase posting, stock and cost snapshot updates, customer history, linked credit balance; idempotent |
+| GET/POST | /suppliers | Tenant-scoped supplier records and purchase reminders |
+| PATCH/DELETE | /suppliers/:id | Authorized supplier changes; protect outstanding balances |
+| GET/POST | /ledger | Receivables / payables and opening balances (avoid duplicate invoices) |
+| POST | /ledger/:id/payments | Idempotent positive partial payment capped at outstanding amount |
+| GET | /gst-records | Record-only tax summary and export; accountant validation required |
+| GET | /actions | Derived daily action list |
+| GET/POST | /impact | Owner-verified evidence-backed incremental benefits; deduplicate |
+| PATCH/DELETE | /impact/:id | Correct entries with audit trail |
+| GET | /retention | Shop customer segmentation and contact history |
+| GET | /forecast | Statistical forecast with coverage and caveats |
+| GET/POST | /referrals | Verified attribution and eligibility |
+| GET | /founder-membership | Real remaining slots, eligibility, duration and verified subscription status |
+| POST | /activity | Minimal consented activity analytics, tenant isolation and retention policy |
+| GET | /admin/subscription-retention | Admin-only aggregate cohorts and actual renewal/churn metrics |
+
+Transactions should use authoritative integer-paise arithmetic, database transactions, nonnegative stock, validated tax treatment, write-once audit entries and compensating credit/debit notes instead of silent edits. Verify actual payment receipt server-side; never trust submitted demo statuses. Platform-wide referral rewards and membership are verified on the backend; don't expose other tenants' records. Real subscription pricing and tax handling require approval before production payments. Keep secure deployment and database secrets outside frontend code. Add durable offline sync after testing conflicts and duplicate writes.

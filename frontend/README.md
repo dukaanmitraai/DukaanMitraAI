@@ -43,9 +43,9 @@ See [docs/BACKEND_CONTRACT.md](docs/BACKEND_CONTRACT.md).
 
 - Demo only: **no actual authentication, server authorization, tenant isolation, subscriptions, payments, AI, automated WhatsApp, or cloud sync.** All plans are preview labels, not enforced entitlements. No real credentials are requested.
 - Browser storage is not a secure database; use fictional sample data. Data can be lost after storage clear. Export before resetting.
-- UI currently English; Hindi/Marathi preference is saved for future translation.
+- English, Hindi and Marathi interface dictionaries are available; untranslated explanatory or legacy text falls back to English.
 - Stock import handles simple comma-separated rows, not arbitrary Excel or quoted CSV.
-- Quote print uses browser print/PDF; quotes are estimates, not GST invoices.
+- Quote and bill print use browser print/PDF; quotations are estimates and demo bills are not validated GST invoices.
 - PWA installation requirements differ by browser and require HTTPS (or localhost) and a production build.
 - Data charts calculate from entered information, not verified accounting records.
 
@@ -54,3 +54,30 @@ Source assets: the user’s two updated DukaanMitra AI logos (`public/assets/log
 ### Animated launch intro
 
 The first document paint includes the uploaded standalone shopping-bag mark and wordmark. The branded splash floats and reveals for about 2.7 seconds (or until the React workspace mounts, if loading takes longer). Skip intro bypasses the minimum timing; reduced-motion preferences bypass motion and the minimum duration. It is not repeated on in-app route navigation. Both optimized assets are included in the versioned offline app shell.
+
+## v2 — daily operations + retention
+
+- Sales/billing and purchases: product lines, discounts, one selected GST rate per transaction, paid/credit amounts, transaction snapshots, stock updates, weighted-average purchase cost, customer history and linked enquiry conversion. Print/PDF demo bill, CSV, consent-aware manual WhatsApp.
+- Udhari / supplier payable ledger: opening balances, automatically linked unpaid invoices, partial settlements and payment history. Recovery does not double-count sales.
+- Supplier directory, next-order reminders and latest recorded price comparison. Expiry dates and low/aged stock rules.
+- Basic GST summary and export (no e-invoicing, GST portal, eligibility determination, or filing).
+- Business Action Centre and notification count based on recorded stock, expiry, due balances, follow-ups, quotes and inactivity.
+- Monthly Impact Report uses owner-entered, evidence-referenced benefits; missed-sale opportunity value is separate. No automatic ROI claim.
+- Customer retention tracking from last purchase, recorded sales, and manual contact dates. Admin preview contains only local device visit counts, not real platform retention or renewal metrics.
+- Statistical 28-day sales forecast (minimum 7 distinct recorded sale days), not generative AI.
+- Business card with contact QR/vCard, native share, PNG and print/PDF. Local printed-English image OCR beta (Tesseract.js); engine assets downloaded only when first used. Review extracted text and enter transactions manually.
+- Local referral records and preview Founder Club. No real referral rewards, seat counts, or payment.
+- Offline English / Hindi / Marathi interface dictionaries, light/dark/system preference. Some explanatory, browser/system, and legacy copy falls back to English. Business names, notes, and user data are not automatically translated.
+- Proposed pricing: 7-day sample-data demo, Starter ₹199/month, first 50 Founder Growth ₹299/month for 12 months, Growth ₹399/month, future Pro ₹699/month. Quarterly/half-year/year view shows full undiscounted price. Demo labels only; no collection or gating.
+- Existing browser data migrated without inventing new transaction history. To see the v2 sample transactions, export your local data first, then restore sample data in Settings (replaces local records).
+- OCR code, core and English language data come from pinned npm dependencies; build copies assets into dist/ocr. No OCR requests to a third-party AI service; the first scan requires resources to download. OCR asset caching is lazy, separate from the versioned app shell.
+
+### Tests
+```sh
+npm run typecheck
+node scripts/test-intro.mjs
+node --experimental-strip-types scripts/test-business.mjs
+npm run build
+```
+
+All data remains a fictional-data frontend demonstration; there is no real auth, tenant separation, cloud sync, payment processing, operational membership or verified business reporting. Do not use real confidential records until backend, financial validation, privacy, security, backup and production monitoring are implemented. Vercel deployment remains a noncommercial demo; verify a commercial-use hosting choice before selling access.

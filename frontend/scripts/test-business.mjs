@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict'
+import {totals,postTransaction,postPayment,balance,businessActions,sumRecords} from '../src/business.ts'
+const day='2026-12-22'
+const data={profile:{business:'Test shop',city:'Test city',gstin:'',owner:'Demo',phone:'',email:'',industry:'Other',language:'English',plan:'Demo'},stock:[{id:'s',name:'Item',qty:10,cost:50,reorder:3,lastSold:'2026-09-01',category:'Test'}],customers:[{id:'c',name:'Test customer',phone:'',total:0,lastPurchase:'2026-10-01',category:'Regular',consent:false,notes:''}],suppliers:[{id:'v',name:'Supplier',phone:'',email:'',notes:'',nextOrder:day,consent:false}],enquiries:[{id:'e',customer:'Test customer',product:'Item',status:'New',reason:'Other',phone:'',value:200,date:day,followUp:day,notes:'',consent:false}],quotes:[],ledger:[],transactions:[],notes:[],impact:[],referrals:[],activity:[]}
+const sale={id:'sale1',kind:'Sale',date:day,partyId:'c',partyName:'',items:[{stockId:'s',name:'Item',qty:2,price:100,cost:0}],discount:10,taxMode:'Intra-state',taxRate:18,paid:100,paymentMode:'Cash',due:day,notes:'',enquiryId:'e'}
+let d=postTransaction(data,sale)
+assert.equal(d.stock[0].qty,8)
+assert.equal(d.stock[0].lastSold,day)
+assert.equal(d.customers[0].total,212.4)
+assert.equal(d.enquiries[0].status,'Won')
+assert.equal(totals(d.transactions[0]).gross,80)
+assert.equal(totals(d.transactions[0]).cgst,16.2)
+assert.equal(totals(d.transactions[0]).sgst,16.2)
+assert.equal(balance(d.ledger[0]),112.4)
+assert.equal(data.stock[0].qty,10,'original data must remain unchanged')
+assert.throws(()=>postTransaction(d,sale),/already recorded/)
+assert.throws(()=>postTransaction(d,{...sale,id:'bad',items:[{...sale.items[0],qty:100}]}),/Not enough stock/)
+assert.throws(()=>postTransaction(d,{...sale,id:'walkin',partyId:''}),/Credit requires/)
+assert.throws(()=>postPayment(d,d.ledger[0].id,200,day,'Cash','p0'),/positive payment/)
+d=postPayment(d,d.ledger[0].id,50,day,'UPI','p1')
+assert.equal(balance(d.ledger[0]),62.4)
+assert.equal(d.transactions.length,1)
+d=postPayment(d,d.ledger[0].id,62.4,day,'Cash','p2')
+assert.equal(balance(d.ledger[0]),0)
+d=postTransaction(d,{...sale,id:'purchase',kind:'Purchase',partyId:'v',enquiryId:undefined,items:[{stockId:'s',name:'Item',qty:2,price:100,cost:0}],paid:212.4,paymentMode:'UPI'})
+assert.equal(d.stock[0].qty,10)
+assert.equal(d.stock[0].cost,58,'weighted average uses purchase cost net of discount, excluding GST')
+assert.equal(sumRecords(d.transactions.filter(t=>t.kind==='Sale')).net,180)
+assert.ok(businessActions(d,day).some(a=>a.title==='Purchase reminder'))
+assert.ok(!businessActions(d,day).some(a=>a.id==='L-sale1'))
+console.log('Business tests passed: stock, weighted purchase cost, taxes, linked enquiry, partial payments, duplicate/invalid/oversell validation, reminders.')
