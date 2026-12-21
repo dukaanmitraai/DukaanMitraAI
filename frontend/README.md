@@ -1,0 +1,52 @@
+# DukaanMitra AI — Frontend
+
+**Har Dukandar Ka AI-Powered Digital Munim**
+
+React + TypeScript + Tailwind CSS + Vite progressive web application for small/family businesses. This directory is an independent frontend and has no backend dependency. A future backend can run in a different repo or folder.
+
+## Run locally
+
+Use Node 22.12+ (24 recommended) and npm.
+
+```sh
+npm ci
+npm run dev
+# Production PWA:
+npm run build
+npm run preview
+```
+
+Open the URL printed by Vite. The dashboard is the default route. Public marketing website: `/#/home`.
+
+## Features
+
+- Responsive dashboard with data-driven KPIs and charts.
+- Enquiry create/edit/delete, status and reason filters; follow-up queue and consent-aware manual WhatsApp links.
+- Customer directory with purchase/retention information.
+- DemandRadar missed-sales analytics; QuotePilot estimate creation and print/save to PDF.
+- StockRescue stock flags, simple CSV import and export, and BusinessDNA searchable knowledge notes.
+- Reports, transparent Business Score, demo pricing, profile and data settings.
+- Public marketing website, demo onboarding, legal notice, help and admin preview.
+- Installable PWA manifest and application icons, online/offline indicator, build-versioned service worker. After one successful online visit, the built app shell can load offline. Data edits are stored in localStorage, not synced.
+
+## Deploy on Vercel
+
+Import the GitHub repository, select **frontend** as Root Directory, Vite as Framework, `npm ci` as install command, `npm run build` as build command, `dist` as output directory, Node 24.x or 22.x. No environment variables are required in demo mode. `vercel.json` configures build settings and service-worker cache headers. Hash routing does not require a catch-all rewrite.
+
+## Backend integration
+
+`src/api.ts` exposes a future fetch transport. `src/types.ts` defines frontend data models. `src/store.tsx` is the local demo adapter. Replace that adapter with authenticated API calls after the backend delivers the agreed contract. Copy `.env.example` to `.env.local` and configure `VITE_API_BASE_URL` when connecting; merely setting the URL does not enable live mode.
+
+See [docs/BACKEND_CONTRACT.md](docs/BACKEND_CONTRACT.md).
+
+## Important limitations
+
+- Demo only: **no actual authentication, server authorization, tenant isolation, subscriptions, payments, AI, automated WhatsApp, or cloud sync.** All plans are preview labels, not enforced entitlements. No real credentials are requested.
+- Browser storage is not a secure database; use fictional sample data. Data can be lost after storage clear. Export before resetting.
+- UI currently English; Hindi/Marathi preference is saved for future translation.
+- Stock import handles simple comma-separated rows, not arbitrary Excel or quoted CSV.
+- Quote print uses browser print/PDF; quotes are estimates, not GST invoices.
+- PWA installation requirements differ by browser and require HTTPS (or localhost) and a production build.
+- Data charts calculate from entered information, not verified accounting records.
+
+Source asset: user's original DukaanMitra AI logo, stored unchanged in `public/assets/logo.webp`. App icon uses a brand-matched D mark.
