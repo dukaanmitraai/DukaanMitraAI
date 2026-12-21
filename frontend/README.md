@@ -49,4 +49,4 @@ See [docs/BACKEND_CONTRACT.md](docs/BACKEND_CONTRACT.md).
 - PWA installation requirements differ by browser and require HTTPS (or localhost) and a production build.
 - Data charts calculate from entered information, not verified accounting records.
 
-Source asset: user's original DukaanMitra AI logo, stored unchanged in `public/assets/logo.webp`. App icon uses a brand-matched D mark.
+Source assets: the user’s two updated DukaanMitra AI logos (`public/assets/logo-horizontal.webp` and `public/assets/logo-square.webp`), trimmed to remove external whitespace. The PWA, favicon, maskable and Apple touch icons use the original shopping-bag chatbot mark.
