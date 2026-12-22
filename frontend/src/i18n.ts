@@ -570,6 +570,46 @@ GST number (optional)|जीएसटी नंबर (वैकल्पिक)
 Mobile number|मोबाइल नंबर|मोबाईल क्रमांक
 Yearly|वार्षिक|वार्षिक
 year|वर्ष|वर्ष
+Date-wise history|तारीख के अनुसार इतिहास|तारखेनुसार इतिहास
+Date-wise business history|तारीख के अनुसार व्यापार इतिहास|तारखेनुसार व्यवसाय इतिहास
+Find records from any saved date|किसी भी सहेजी गई तारीख के रिकॉर्ड खोजें|जतन केलेल्या तारखेच्या नोंदी शोधा
+Open calendar|कैलेंडर खोलें|दिनदर्शिका उघडा
+Calendar|कैलेंडर|दिनदर्शिका
+Exact date|सटीक तारीख|अचूक तारीख
+Date selection|तारीख का चयन|तारीख निवडा
+Single date|एक तारीख|एक तारीख
+Date range|तारीख की अवधि|तारखांचा कालावधी
+From date|शुरू की तारीख|सुरुवातीची तारीख
+To date|अंतिम तारीख|शेवटची तारीख
+Business module|व्यापार अनुभाग|व्यवसाय विभाग
+All dates|सभी तारीखें|सर्व तारखा
+Back to module|अनुभाग पर वापस जाएँ|विभागाकडे परत जा
+Search party, product or reference|पार्टी, उत्पाद या संदर्भ खोजें|पार्टी, उत्पादन किंवा संदर्भ शोधा
+Recorded activity|दर्ज गतिविधि|नोंदवलेल्या क्रिया
+matching records|मिलते रिकॉर्ड|जुळणाऱ्या नोंदी
+No records for this selection|इस चयन के लिए कोई रिकॉर्ड नहीं|या निवडीसाठी नोंदी नाहीत
+Choose another date, range or business module.|दूसरी तारीख, अवधि या विभाग चुनें।|दुसरी तारीख, कालावधी किंवा विभाग निवडा.
+Find recorded business activity by date, date range, customer, supplier, product or reference.|तारीख, अवधि, ग्राहक, सप्लायर, उत्पाद या संदर्भ से गतिविधि खोजें।|तारीख, कालावधी, ग्राहक, पुरवठादार, उत्पादन किंवा संदर्भाने नोंदी शोधा.
+From date must be on or before the to date.|शुरू की तारीख अंतिम तारीख से बाद की नहीं हो सकती।|सुरुवातीची तारीख शेवटच्या तारखेनंतर असू शकत नाही.
+Show more records|और रिकॉर्ड दिखाएँ|आणखी नोंदी दाखवा
+Download original bill|मूल बिल डाउनलोड करें|मूळ बिल डाउनलोड करा
+Open related module|संबंधित अनुभाग खोलें|संबंधित विभाग उघडा
+Paid at billing|बिल बनाते समय भुगतान|बिल करताना भरलेली रक्कम
+Sales billed|बिक्री बिल की रकम|विक्री बिलाची रक्कम
+Purchases billed|खरीद बिल की रकम|खरेदी बिलाची रक्कम
+Payments received|भुगतान प्राप्त|प्राप्त देयके
+Payments sent|भुगतान किए|केलेली देयके
+Scheduled follow-up|निर्धारित फॉलो-अप|नियोजित फॉलो-अप
+Last recorded contact|अंतिम दर्ज संपर्क|शेवटचा नोंदवलेला संपर्क
+Knowledge last updated|ज्ञान का अंतिम अपडेट|माहिती शेवटची अद्ययावत
+Bill photo saved|बिल की फोटो सहेजी|बिलचा फोटो जतन केला
+Verified benefit entry|सत्यापित लाभ रिकॉर्ड|पडताळलेल्या लाभाची नोंद
+Bill files|बिल फाइलें|बिल फायली
+Impact|प्रभाव|परिणाम
+Knowledge|व्यापार ज्ञान|व्यवसाय ज्ञान
+Referrals|रेफरल|रेफरल
+Amounts are recorded bill totals, not profit. Payment entries exclude amounts paid at billing. Latest statuses and notes are shown; historical stock snapshots and deleted records are not reconstructed.|राशियाँ बिल की कुल रकम हैं, लाभ नहीं। भुगतान प्रविष्टियों में बिल के समय का भुगतान शामिल नहीं है। नवीनतम स्थिति और नोट्स दिखते हैं; पुराना स्टॉक और हटाए गए रिकॉर्ड पुनर्निर्मित नहीं होते।|रक्कम बिलाची एकूण रक्कम आहे, नफा नाही. देयक नोंदींमध्ये बिल करताना भरलेली रक्कम नाही. सध्याची स्थिती आणि टिपा दाखवल्या आहेत; जुना साठा आणि हटवलेल्या नोंदी पुन्हा तयार होत नाहीत.
+Bill file storage is unavailable. Other records are still shown.|बिल फाइल संग्रह उपलब्ध नहीं है। अन्य रिकॉर्ड दिख रहे हैं।|बिल फाइल संग्रह उपलब्ध नाही. इतर नोंदी दिसत आहेत.
 `.trim().split('\n')
 const dict=new Map<string,[string,string]>()
 for(const row of entries){const [key,hi,mr]=row.split('|');if(key&&hi&&mr)dict.set(key,[hi,mr])}
