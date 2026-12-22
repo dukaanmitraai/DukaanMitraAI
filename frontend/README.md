@@ -1,6 +1,6 @@
 # DukaanMitra AI — Frontend
 
-**Har Dukandar Ka AI-Powered Digital Munim**
+**Har Dukaandaar Ka AI-Powered Digital Munim**
 
 React + TypeScript + Tailwind CSS + Vite progressive web application for small/family businesses. This directory is an independent frontend and has no backend dependency. A future backend can run in a different repo or folder.
 
@@ -21,6 +21,8 @@ Open the URL printed by Vite. The dashboard is the default route. Public marketi
 ## Features
 
 - Responsive dashboard with data-driven KPIs and charts.
+- Offline English, Hindi, Marathi and Hinglish interface dictionaries; onboarding defaults to Hinglish for new workspaces, and language selection persists. User-entered business records and original file contents are unchanged.
+- Animated homepage dashboard, chart bars and ambient graphics; honors reduced-motion preference.
 - Enquiry create/edit/delete, status and reason filters; follow-up queue and consent-aware manual WhatsApp links.
 - Customer directory with purchase/retention information.
 - DemandRadar missed-sales analytics; QuotePilot estimate creation and print/save to PDF.

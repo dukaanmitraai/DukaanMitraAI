@@ -1,6 +1,6 @@
 export type Status = 'New' | 'Follow-up' | 'Won' | 'Lost'
 export type Reason = 'Out of stock' | 'Size unavailable' | 'Price objection' | 'Comparing options' | 'Other'
-export type Language = 'English' | 'Hindi' | 'Marathi'
+export type Language = 'English' | 'Hindi' | 'Marathi' | 'Hinglish'
 export type Theme = 'Light' | 'Dark' | 'System'
 export type Plan = 'Demo' | 'Starter' | 'Founder Growth' | 'Growth' | 'Pro'
 export interface Enquiry { id: string; customer: string; phone: string; product: string; value: number; status: Status; reason: Reason; date: string; followUp: string; notes: string; consent: boolean }
