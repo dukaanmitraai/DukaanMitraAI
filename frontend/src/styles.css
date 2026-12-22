@@ -236,3 +236,29 @@
 
 .language-switch select{width:76px;min-width:0}
 @media(max-width:480px){.language-switch select{width:59px;font-size:11px}.landing-header .language-switch select{width:58px;font-size:11px}}
+
+/* Shared workspace banners: keep all text and actions readable in both themes. */
+.demo-banner{font-size:12px;line-height:1.5;flex-wrap:wrap}
+.demo-banner>span{min-width:0;flex:1 1 240px}
+.demo-banner a{display:inline-flex;flex-shrink:0;min-height:32px;padding:5px 8px;border-radius:6px;font-size:12px;color:#175b36}
+.demo-banner a:hover{background:#d8f0e1;text-decoration:underline;text-underline-offset:3px}
+.history-shortcut{background:var(--dm-surface);border-color:var(--dm-border);color:var(--dm-text)}
+.history-shortcut>div{flex:1 1 200px}
+.history-shortcut>div>svg{color:var(--dm-accent)}
+.history-shortcut strong{color:var(--dm-text);font-size:14px;overflow-wrap:anywhere}
+.history-shortcut small{color:var(--dm-secondary);overflow-wrap:anywhere}
+.history-shortcut .btn{min-height:36px}
+[data-theme=dark] .demo-banner a{color:#77e7aa}
+[data-theme=dark] .demo-banner a:hover{background:#213f55;color:#a5f5c7}
+[data-theme=dark] .connection{color:#77e7aa}
+[data-theme=dark] .connection.offline{color:#f6c570}
+[data-theme=dark] .history-shortcut .btn.secondary:hover{background:#29435f;border-color:#6c99cf;color:var(--dm-text)}
+[data-theme=dark] .history-date,[data-theme=dark] .history-main small{color:var(--dm-secondary)}
+[data-theme=dark] .history-record:hover{background:#203650}
+[data-theme=dark] .history-item+.history-item,[data-theme=dark] .history-summary-list span{border-color:var(--dm-border)}
+@media(max-width:700px){
+ .demo-banner{align-items:flex-start;gap:4px 10px;font-size:12px;padding:10px 12px}
+ .demo-banner a{display:inline-flex;margin-left:10px;min-height:40px;white-space:normal}
+ .history-shortcut{margin-bottom:4px;gap:10px}
+ .history-shortcut .btn{min-height:40px}
+}
