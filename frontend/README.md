@@ -70,7 +70,7 @@ The first document paint includes the uploaded standalone shopping-bag mark and 
 - Business card with contact QR/vCard, native share, PNG and print/PDF. Local printed-English image OCR beta (Tesseract.js); engine assets downloaded only when first used. Review extracted text and enter transactions manually.
 - Local referral records and preview Founder Club. No real referral rewards, seat counts, or payment.
 - Offline English / Hindi / Marathi interface dictionaries, light/dark/system preference. Some explanatory, browser/system, and legacy copy falls back to English. Business names, notes, and user data are not automatically translated.
-- Proposed pricing: 7-day sample-data demo, Starter ₹199/month, first 50 Founder Growth ₹299/month for 12 months, Growth ₹399/month, future Pro ₹699/month. Quarterly/half-year/year view shows full undiscounted price. Demo labels only; no collection or gating.
+- Pricing: 7-day sample-data demo, Starter ₹199/month or ₹1,999/year, first 50 Founder Growth ₹399/month or ₹3,499/year with 12-month price protection, Growth ₹549/month or ₹5,499/year. Monthly and yearly only; demo labels only, no collection or gating.
 - Existing browser data migrated without inventing new transaction history. To see the v2 sample transactions, export your local data first, then restore sample data in Settings (replaces local records).
 - OCR code, core and English language data come from pinned npm dependencies; build copies assets into dist/ocr. No OCR requests to a third-party AI service; the first scan requires resources to download. OCR asset caching is lazy, separate from the versioned app shell.
 
@@ -79,6 +79,7 @@ The first document paint includes the uploaded standalone shopping-bag mark and 
 npm run typecheck
 node scripts/test-intro.mjs
 node --experimental-strip-types scripts/test-business.mjs
+node --experimental-strip-types scripts/test-pricing.mjs
 npm run build
 ```
 
@@ -90,7 +91,7 @@ All data remains a fictional-data frontend demonstration; there is no real auth,
 - Removed inaccurate OCR and its runtime packages. Bill Files stores camera/uploaded original images directly in IndexedDB on this device. Rotate/preview/download, manually enter data below the photo, and save with a business-code bill number. Inventory-linked products update stock; unlinked manual lines do not. New parties created with entered name/address/phone; payment balances link to ledger. Optional handwritten signature areas on print, no electronic signature. No tax invoice certification.
 - First device visit: six illustrated product walkthrough slides (actual demo screen captures), skip option, existing brand animation, and profile setup. Custom JPG/PNG logos resized to device-local WebP. Existing demo records preserved on setup.
 - Local account/session preview, direct support phone/email, explicit local permanent deletion with reason and typed confirmation. **Real OTP, Google or email authentication, server-side deletion, cross-device data isolation and billing are not connected.** No SMS or OAuth provider activated. Authentication controls are clearly disabled; a local session is not a security boundary.
-- Monthly/annual only: Starter ₹199 / ₹1,999; Founder Growth ₹299 / ₹2,999 (first 50 proposed, 12-month price protection); Growth ₹399 / ₹3,999. Pro removed pending secure multi-branch and role support. Existing Pro demo selection migrates to Growth. Annual impact fee defaults to annual / 12.
+- Monthly/annual only: Starter ₹199 / ₹1,999; Founder Growth ₹399 / ₹3,499 (first 50 proposed, 12-month price protection); Growth ₹549 / ₹5,499. Pro removed pending secure multi-branch and role support. Existing Pro demo selection migrates to Growth. Annual impact fee defaults to annual / 12.
 - Bill photos are separate from the JSON records backup: download original images from Bill Files. Retain separate copies. Use fictional demo records only. Commercial production requires secure backend, hosted file and auth configuration and operational review.
 - Visiting card sharing exports the complete designed PNG (business logo, details, QR), not text. Actual card PDF download and print are available. Email/WhatsApp use the native share sheet if it accepts files; otherwise download the PNG and attach manually. Browser mailto/WhatsApp links cannot auto-attach local files.
 
