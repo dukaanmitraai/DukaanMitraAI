@@ -1,6 +1,7 @@
 import {createContext,useContext,useState,useEffect,useRef,type ReactNode} from 'react'
 import type {Data,Enquiry,Profile,Transaction,PaymentMode,Quote} from './types'
 import {postTransaction,postPayment,balance} from './business'
+import {requestExport} from './Exports'
 export const money=(n:number)=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',minimumFractionDigits:0,maximumFractionDigits:2}).format(n)
 export const isoDate=(diff=0)=>{const d=new Date();d.setDate(d.getDate()+diff);return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)}
 export const dateLabel=(s:string)=>s?new Date(s+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}):'—'
@@ -35,10 +36,10 @@ suppliers:[{id:'sup1',name:'Sample Footwear Traders',phone:'',email:'',notes:'Sa
 transactions:sampleSales(),ledger:[{id:'L-demo',partyId:'c1',partyName:'Vikram Joshi',kind:'Receivable',date:isoDate(-10),due:isoDate(-1),amount:1500,reference:'Sample opening balance',source:'Manual',payments:[{id:'p-demo',date:isoDate(-3),amount:500,mode:'Cash'}]}],impact:[{id:'impact-demo',date:isoDate(),category:'Supplier savings',amount:450,evidence:'Fictional sample: supplier price comparison, SAMPLE-01'}],referrals:[],activity:[isoDate()]})
 const STORAGE='dukaanmitra-demo-v1'
 export type Collection='enquiries'|'customers'|'quotes'|'stock'|'notes'|'suppliers'|'ledger'|'impact'|'referrals'
-interface Store {data:Data; save:<K extends Collection>(key:K,item:Data[K][number])=>void; remove:(key:Collection,id:string)=>void; profile:(p:Profile)=>void; transact:(t:Transaction)=>void; receive:(id:string,amount:number,date:string,mode:PaymentMode)=>void; reset:()=>void; clear:()=>void; error:string}
+interface Store {data:Data; save:<K extends Collection>(key:K,item:Data[K][number])=>void; remove:(key:Collection,id:string)=>void; profile:(p:Profile)=>void; transact:(t:Transaction)=>void; receive:(id:string,amount:number,date:string,mode:PaymentMode)=>void; reset:()=>void; clear:()=>void; deleteProfile:()=>void; error:string}
 const Context=createContext<Store|null>(null)
 function load():Data{
- try{const p=JSON.parse(localStorage.getItem(STORAGE)||'null');if(p&&Array.isArray(p.enquiries)&&Array.isArray(p.customers)&&Array.isArray(p.quotes)&&Array.isArray(p.stock)&&Array.isArray(p.notes)&&p.profile){const arrays=['suppliers','transactions','ledger','impact','referrals','activity'];for(const k of arrays)if(!Array.isArray(p[k]))p[k]=[];return {...p,profile:{theme:'System',gstin:'',upi:'',referralCode:'MITRA-DEMO',...p.profile}}}}catch{}
+ try{const p=JSON.parse(localStorage.getItem(STORAGE)||'null');if(p&&Array.isArray(p.enquiries)&&Array.isArray(p.customers)&&Array.isArray(p.quotes)&&Array.isArray(p.stock)&&Array.isArray(p.notes)&&p.profile){const arrays=['suppliers','transactions','ledger','impact','referrals','activity'];for(const k of arrays)if(!Array.isArray(p[k]))p[k]=[];return {...p,profile:{theme:'System',gstin:'',upi:'',referralCode:'MITRA-DEMO',...p.profile,plan:p.profile.plan==='Pro'?'Growth':p.profile.plan}}}}catch{}
  return seedData()
 }
 export function BusinessProvider({children}:{children:ReactNode}){
@@ -49,9 +50,10 @@ export function BusinessProvider({children}:{children:ReactNode}){
  useEffect(()=>{const m=matchMedia('(prefers-color-scheme: dark)');const update=()=>{document.documentElement.dataset.theme=(data.profile.theme==='Dark'||(data.profile.theme!=='Light'&&m.matches))?'dark':'light';document.documentElement.lang=data.profile.language==='Hindi'?'hi':data.profile.language==='Marathi'?'mr':'en'};update();m.addEventListener('change',update);return()=>m.removeEventListener('change',update)},[data.profile.theme,data.profile.language])
  function save<K extends Collection>(key:K,item:Data[K][number]){apply(p=>{const items=p[key] as {id:string}[];return {...p,[key]:items.some(x=>x.id===item.id)?items.map(x=>x.id===item.id?item:x):[item,...items]}})}
  function remove(key:Collection,id:string){apply(p=>{if((key==='customers'||key==='suppliers')&&p.ledger.some(e=>e.partyId===id&&balance(e)>0))throw Error('Settle outstanding balances before deleting this record.');return {...p,[key]:(p[key] as {id:string}[]).filter(x=>x.id!==id)}})}
- return <Context.Provider value={{data,save,remove,profile:p=>apply(prev=>({...prev,profile:p})),transact:t=>apply(d=>postTransaction(d,t)),receive:(id,a,d,m)=>apply(p=>postPayment(p,id,a,d,m,uid())),reset:()=>apply(()=>seedData()),clear:()=>apply(p=>({...p,enquiries:[],customers:[],quotes:[],stock:[],notes:[],suppliers:[],transactions:[],ledger:[],impact:[],referrals:[],activity:[]})),error}}>{children}</Context.Provider>
+ function deleteProfile(){const p=ref.current;const next:Data={...p,enquiries:[],customers:[],quotes:[],stock:[],notes:[],suppliers:[],transactions:[],ledger:[],impact:[],referrals:[],activity:[],profile:{owner:'',business:'',city:'',industry:'Other',phone:'',email:'',language:p.profile.language,theme:p.profile.theme,plan:'Demo',onboarded:false}};localStorage.setItem(STORAGE,JSON.stringify(next));apply(()=>next)}
+ return <Context.Provider value={{data,save,remove,deleteProfile,profile:p=>apply(prev=>({...prev,profile:p})),transact:t=>apply(d=>postTransaction(d,t)),receive:(id,a,d,m)=>apply(p=>postPayment(p,id,a,d,m,uid())),reset:()=>apply(()=>seedData()),clear:()=>apply(p=>({...p,enquiries:[],customers:[],quotes:[],stock:[],notes:[],suppliers:[],transactions:[],ledger:[],impact:[],referrals:[],activity:[]})),error}}>{children}</Context.Provider>
 }
 export function useBusiness(){const s=useContext(Context);if(!s)throw Error('BusinessProvider missing');return s}
 export function downloadFile(name:string,value:string,type='text/plain'){const url=URL.createObjectURL(new Blob([value],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-export function csvExport(name:string,rows:object[]){if(!rows.length)return;const keys=Object.keys(rows[0]);const safe=(x:unknown)=>{let s=String(x??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};downloadFile(name+'.csv',[keys.map(safe).join(','),...rows.map(row=>keys.map(key=>safe((row as Record<string,unknown>)[key])).join(','))].join('\n'),'text/csv;charset=utf-8')}
+export function csvExport(name:string,rows:object[]){requestExport(name,rows)}
 export const age=(s:string)=>Math.max(0,Math.floor((Date.now()-new Date(s+'T00:00:00').getTime())/86400000))

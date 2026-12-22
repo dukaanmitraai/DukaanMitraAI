@@ -16,20 +16,28 @@ export const balance=(e:LedgerEntry)=>round(e.amount-e.payments.reduce((s,p)=>s+
 export function postTransaction(data:Data,t:Transaction):Data{
  if(data.transactions.some(x=>x.id===t.id))throw Error('This transaction was already recorded.')
  if(!t.date||!t.items.length||!finite(t.discount)||t.discount>100||!finite(t.taxRate)||t.taxRate>100||!finite(t.paid))throw Error('Check the transaction details.')
+ if(t.manual&&!t.partyId&&t.partyName.trim()){
+  const id='PARTY-'+t.id
+  if(t.kind==='Sale')data={...data,customers:[{id,name:t.partyName.trim(),phone:t.partyPhone||'',address:t.partyAddress||'',category:'New',lastPurchase:'',total:0,consent:false,notes:''},...data.customers]}
+  else data={...data,suppliers:[{id,name:t.partyName.trim(),phone:t.partyPhone||'',address:t.partyAddress||'',email:'',notes:'',consent:false,nextOrder:''},...data.suppliers]}
+  t={...t,partyId:id}
+ }
  const party=t.kind==='Sale'?data.customers.find(x=>x.id===t.partyId):data.suppliers.find(x=>x.id===t.partyId)
  if(t.kind==='Purchase'&&!party)throw Error('Select a supplier.')
  if(t.partyId&&!party)throw Error('Select an existing customer or supplier.')
  const stock=data.stock.map(x=>({...x}))
  const items=t.items.map(i=>{
   const product=stock.find(s=>s.id===i.stockId)
-  if(!product||!Number.isInteger(i.qty)||i.qty<=0||!finite(i.price))throw Error('Select a product and enter a valid quantity and price.')
+  if(!Number.isFinite(i.qty)||i.qty<=0||!finite(i.price)||(!t.manual&&!Number.isInteger(i.qty)))throw Error('Enter a valid quantity and price.')
+  if(!product&&t.manual&&!i.stockId&&i.name.trim()&&finite(i.cost))return {...i,name:i.name.trim(),cost:t.kind==='Purchase'?i.price:i.cost}
+  if(!product)throw Error('Select a product.')
   if(t.kind==='Sale'&&product.qty<i.qty)throw Error('Not enough stock: '+product.name)
   const item={...i,name:product.name,cost:t.kind==='Sale'?product.cost:i.price}
   if(t.kind==='Sale'){product.qty-=i.qty;if(t.date>product.lastSold)product.lastSold=t.date}
   else{const costAfterDiscount=i.price*(1-t.discount/100);product.cost=round((product.qty*product.cost+i.qty*costAfterDiscount)/(product.qty+i.qty));product.qty+=i.qty}
   return item
  })
- const record={...t,items,partyName:party?.name||'Walk-in',businessName:data.profile.business,businessCity:data.profile.city,businessGstin:data.profile.gstin||''}
+ const record={...t,items,partyName:party?.name||'Walk-in',businessName:data.profile.business,businessCity:data.profile.city,businessGstin:data.profile.gstin||'',businessAddress:data.profile.address||data.profile.city,businessLogo:data.profile.logo,partyAddress:t.partyAddress||party?.address||'',partyPhone:t.partyPhone||party?.phone||''}
  const sum=totals(record)
  if(!finite(sum.total)||t.paid>sum.total)throw Error('Payment cannot exceed the total.')
  const due=round(sum.total-t.paid)

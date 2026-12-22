@@ -27,7 +27,7 @@ function session(reduced = false) {
   window.matchMedia = () => ({ matches: reduced })
   window.location = { reload() { reloaded = true } }
   vm.runInNewContext(code, {
-    window, document: { getElementById: id => elements[id], documentElement },
+    localStorage:{getItem:()=> '1'}, window, document: { getElementById: id => elements[id], documentElement },
     performance: { now: () => now },
     setTimeout(callback, delay) { const id = ++serial; timers.set(id,{callback, at:now+delay}); return id },
     clearTimeout(id) { timers.delete(id) },

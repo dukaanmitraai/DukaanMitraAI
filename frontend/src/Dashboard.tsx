@@ -1,3 +1,4 @@
+import {BrandAvatar} from './Onboarding'
 import {useMemo,useState} from 'react'
 import {Link} from 'react-router-dom'
 import {ArrowRight, TrendingUp, TrendingDown, Users, IndianRupee, Clock3, Target, Sparkles, ArrowUpRight, CalendarDays, ClipboardList, PackageSearch, Plus, FileText, MessageCircle, CheckCircle2, CircleAlert} from 'lucide-react'
@@ -19,7 +20,7 @@ export function Dashboard(){
  const recent=[...data.enquiries].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,5)
  const aging=data.stock.filter(s=>age(s.lastSold)>=90)
  return <>
- <div className="welcome"><div><div className="eyebrow"><span className="green-dot"/> {t("YOUR BUSINESS AT A GLANCE")}</div><h1>{t("Good to see you")}, {data.profile.owner.split(' ')[0]}! <span className="wave">✳</span></h1><p>{data.profile.business} · {t("Monthly Impact Report")}</p></div><div className="flex flex-wrap items-center gap-3"><label className="date-select"><CalendarDays size={17}/><select aria-label="Report period" value={range} onChange={e=>setRange(e.target.value)}><option value="7">{t("Last 7 days")}</option><option value="30">{t("Last 30 days")}</option><option value="90">{t("Last 90 days")}</option></select></label><button className="btn primary" onClick={()=>setAdd(true)}><Plus size={18}/> {t("Add enquiry")}</button></div></div>
+ <div className="welcome"><div className="flex items-center gap-3 min-w-0"><BrandAvatar profile={data.profile} className="business-avatar-large"/><div className="min-w-0"><div className="eyebrow"><span className="green-dot"/> {t("YOUR BUSINESS AT A GLANCE")}</div><h1>{t("Good to see you")}, {data.profile.owner.split(' ')[0]}! <span className="wave">✳</span></h1><p>{data.profile.business} · {t("Monthly Impact Report")}</p></div></div><div className="flex flex-wrap items-center gap-3"><label className="date-select"><CalendarDays size={17}/><select aria-label="Report period" value={range} onChange={e=>setRange(e.target.value)}><option value="7">{t("Last 7 days")}</option><option value="30">{t("Last 30 days")}</option><option value="90">{t("Last 90 days")}</option></select></label><button className="btn primary" onClick={()=>setAdd(true)}><Plus size={18}/> {t("Add enquiry")}</button></div></div>
  <DashboardBusiness/>
  <Panel title="Growth Studio" sub="Enquiries and conversion performance"><div className="p-4 stats-grid">
  <Stat label="Won enquiry value" value={money(winValue)} foot={won.length+' won enquiries in period'} icon={IndianRupee} color="green"/>

@@ -539,6 +539,37 @@ Correct any errors manually; scanning does not post accounting entries.|गल�
 Referral tracking is local demo only. No automatic credit, actual membership allocation or cash payout.|रेफरल केवल स्थानीय डेमो है। वास्तविक क्रेडिट, सदस्यता या भुगतान नहीं।|रेफरल फक्त स्थानिक डेमो. प्रत्यक्ष क्रेडिट, सदस्यता वा देयक नाही.
 Actual availability and membership status require the backend.|वास्तविक उपलब्धता और सदस्यता के लिए बैकएंड आवश्यक।|प्रत्यक्ष उपलब्धता व सदस्यतेसाठी बॅकएंड आवश्यक.
 Demo only. Use fictional data. Browser storage is not encrypted, authenticated or cloud-synced by the app.|केवल डेमो। काल्पनिक डेटा इस्तेमाल करें। सुरक्षित लॉगिन, एन्क्रिप्शन या क्लाउड सिंक नहीं।|केवळ डेमो. काल्पनिक डेटा वापरा. सुरक्षित लॉगिन, एन्क्रिप्शन वा क्लाउड सिंक नाही.
+Bill files & manual billing|बिल फ़ाइलें और मैनुअल बिलिंग|बिल फाइल्स व मॅन्युअल बिलिंग
+Export / share|निर्यात / साझा करें|निर्यात / शेअर करा
+Download or share records|रिकॉर्ड डाउनलोड या साझा करें|नोंदी डाउनलोड किंवा शेअर करा
+Download file|फ़ाइल डाउनलोड करें|फाइल डाउनलोड करा
+Share file|फ़ाइल साझा करें|फाइल शेअर करा
+Search name or phone|नाम या फ़ोन खोजें|नाव किंवा फोन शोधा
+Account & sign-in|खाता और साइन-इन|खाते व साइन-इन
+Customer support|ग्राहक सहायता|ग्राहक सहाय्य
+Business logo (optional)|व्यापार का लोगो (वैकल्पिक)|व्यवसायाचा लोगो (ऐच्छिक)
+Store address|दुकान का पता|दुकानचा पत्ता
+Generated bill number|बिल क्रमांक|बिल क्रमांक
+Original bill no. (optional)|मूल बिल नंबर (वैकल्पिक)|मूळ बिल क्रमांक (ऐच्छिक)
+Bill date|बिल की तारीख|बिल दिनांक
+Search existing customer / supplier|ग्राहक या आपूर्तिकर्ता खोजें|ग्राहक किंवा पुरवठादार शोधा
+Party / customer name|पार्टी या ग्राहक का नाम|पार्टी किंवा ग्राहकाचे नाव
+Contact details|संपर्क विवरण|संपर्क माहिती
+Party address|पार्टी का पता|पार्टीचा पत्ता
+Link inventory (optional)|स्टॉक से जोड़ें (वैकल्पिक)|स्टॉकशी जोडा (ऐच्छिक)
+Product name|उत्पाद का नाम|उत्पादनाचे नाव
+Quantity|मात्रा|प्रमाण
+Unit price (₹)|प्रति यूनिट दर (₹)|प्रति युनिट दर (₹)
+Unit cost (₹)|प्रति यूनिट लागत (₹)|प्रति युनिट खर्च (₹)
+GST (optional)|जीएसटी (वैकल्पिक)|जीएसटी (ऐच्छिक)
+Payment status|भुगतान स्थिति|पेमेंट स्थिती
+Amount paid|भुगतान राशि|भरलेली रक्कम
+Full store address|दुकान का पूरा पता|दुकानचा पूर्ण पत्ता
+City / town|शहर / कस्बा|शहर / गाव
+GST number (optional)|जीएसटी नंबर (वैकल्पिक)|जीएसटी क्रमांक (ऐच्छिक)
+Mobile number|मोबाइल नंबर|मोबाईल क्रमांक
+Yearly|वार्षिक|वार्षिक
+year|वर्ष|वर्ष
 `.trim().split('\n')
 const dict=new Map<string,[string,string]>()
 for(const row of entries){const [key,hi,mr]=row.split('|');if(key&&hi&&mr)dict.set(key,[hi,mr])}

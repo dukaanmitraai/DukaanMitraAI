@@ -148,6 +148,10 @@
       const skip = document.getElementById('launch-skip');
       const retry = document.getElementById('launch-retry');
       const status = document.getElementById('launch-status');
+      let hasSeenWelcome = false; try { hasSeenWelcome = !!localStorage.getItem('dukaanmitra-welcome-v3'); } catch {}
+      if (!hasSeenWelcome) {
+        overlay.remove(); root.removeAttribute('inert'); document.documentElement.classList.remove('intro-opening'); return;
+      }
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const started = performance.now();
       const minimum = reduced ? 0 : 2350;
