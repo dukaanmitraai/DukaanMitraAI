@@ -310,3 +310,18 @@
 [data-theme=dark] .workspace-mode,[data-theme=dark] .mobile-mode,[data-theme=dark] .simple-action{background:#13243b;border-color:var(--dm-border);color:var(--dm-text)}
 [data-theme=dark] .workspace-mode button:not([aria-pressed=true]),[data-theme=dark] .mobile-mode button:not([aria-pressed=true]),[data-theme=dark] .simple-action small,[data-theme=dark] .simple-action>svg{color:var(--dm-secondary)}
 [data-theme=dark] .simple-action:hover{background:#203650;border-color:var(--dm-accent)}
+
+/* Cloud account is isolated from the local sample workspace. */
+.cloud-auth-page{min-height:100vh;position:relative;padding:clamp(16px,4vw,48px) 16px 56px}
+.cloud-auth-wrap{position:relative;max-width:640px;margin:0 auto;display:grid;gap:18px}
+.cloud-auth-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cloud-auth-top .brand-logo{max-width:min(100%,260px)}
+.cloud-auth-wrap .btn{white-space:normal;min-height:44px}
+.cloud-google{justify-content:center;gap:14px}
+.cloud-google .google-g{font-weight:800;color:#4285f4;font-size:1.25rem}
+.cloud-auth-divider{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:.75rem;font-weight:600}
+.cloud-auth-divider::before,.cloud-auth-divider::after{content:"";height:1px;flex:1;background:currentColor;opacity:.35}
+.cloud-identity{display:flex;align-items:center;gap:12px;padding:12px 0;overflow-wrap:anywhere}
+.cloud-success{display:flex;gap:8px;align-items:center;font-weight:600;color:#15803d}
+[data-theme=dark] .cloud-success{color:#6ee7a7}
+.cloud-challenge{min-height:66px;max-width:100%;overflow:auto}

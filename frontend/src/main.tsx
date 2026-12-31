@@ -13,5 +13,10 @@ function ReadyApp() {
   return <App/>
 }
 
+// Supabase PKCE returns to the fixed root URL with a code. Keep the query until the SDK exchanges it.
+const callbackParams=new URLSearchParams(window.location.search)
+if(callbackParams.has('code')||callbackParams.has('error')||callbackParams.has('error_description')){
+ window.history.replaceState(null,'',window.location.pathname+window.location.search+'#/signin')
+}
 createRoot(document.getElementById('root')!).render(<React.StrictMode><HashRouter><BusinessProvider><ReadyApp/></BusinessProvider></HashRouter></React.StrictMode>)
 if(import.meta.env.PROD && 'serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register(new URL('./sw.js',document.baseURI)).catch(console.error))

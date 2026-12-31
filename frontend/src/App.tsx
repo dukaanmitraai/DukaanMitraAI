@@ -1,8 +1,8 @@
 import {History,HistoryLink} from './History'
 import {CalendarDays} from 'lucide-react'
 import {ExportDialog} from './Exports'
-import {WelcomeFlow,ProfileSetup,AccountPage,SignInPage,BrandAvatar,INTRO_KEY} from './Onboarding'
-import {useEffect,useState} from 'react'
+import {WelcomeFlow,ProfileSetup,AccountPage,BrandAvatar,INTRO_KEY} from './Onboarding'
+import {useEffect,useState,lazy,Suspense} from 'react'
 import {Routes,Route,Navigate,NavLink,Link,useLocation,useNavigate} from 'react-router-dom'
 import {LayoutDashboard,ClipboardList,Target,Clock3,Users,FileText,PackageSearch,BookOpen,ChartNoAxesCombined,Settings as SettingsIcon,HelpCircle,Menu,X,Bell,ChevronDown,ChevronRight,LogOut,Download,WifiOff,Smartphone,ExternalLink,ShieldCheck,PanelLeftClose,Store,Search,Plus,CreditCard,Receipt,ShoppingCart,Wallet,Truck,ScanLine,Contact,Gift,Sparkles,TrendingUp,Languages,Boxes} from 'lucide-react'
 import {Logo,Modal,Notice} from './components'
@@ -19,6 +19,7 @@ import {ActionCentre,Impact,Retention,Forecast} from './Growth'
 import {BusinessCard,BillScanner,ReferralCentre} from './Tools'
 import {businessActions} from './business'
 import type {Language} from './types'
+const CloudSignIn=lazy(()=>import('./CloudSignIn').then(m=>({default:m.CloudSignIn})))
 const groups=[
 {name:'WORKSPACE',items:[{label:'Overview',path:'/dashboard',icon:LayoutDashboard},{label:'Action Centre',path:'/actions',icon:Sparkles},{label:'Date-wise history',path:'/history',icon:CalendarDays}]},
 {name:'DAILY BUSINESS',items:[{label:'Sales & billing',path:'/sales',icon:Receipt},{label:'Purchases',path:'/purchases',icon:ShoppingCart},{label:'Udhari & payments',path:'/udhari',icon:Wallet},{label:'Customers',path:'/customers',icon:Users},{label:'Inventory',path:'/stock',icon:PackageSearch},{label:'Suppliers',path:'/suppliers',icon:Truck},{label:'GST records',path:'/gst',icon:FileText}]},
@@ -49,5 +50,5 @@ export default function App(){
  useEffect(()=>{const annotate=()=>document.querySelectorAll('.table-wrap table').forEach(table=>{const heads=Array.from(table.querySelectorAll('thead th')).map(h=>h.textContent||'');table.querySelectorAll('tbody tr').forEach(row=>Array.from(row.children).forEach((cell,i)=>{if(cell.tagName==='TD')cell.setAttribute('data-label',heads[i]||'')}))});annotate();const obs=new MutationObserver(annotate);obs.observe(document.getElementById('root')!,{childList:true,subtree:true});return()=>obs.disconnect()},[])
  const outside=['/privacy','/terms','/signin','/start'].includes(location.pathname)
  if(intro&&!outside)return <><WelcomeFlow onFinish={()=>setIntro(false)}/><ExportDialog/></>
- return <><Routes><Route path="/home" element={<Landing/>}/><Route path="/start" element={<ProfileSetup onFinish={()=>setIntro(false)}/>}/><Route path="/signin" element={<SignInPage/>}/><Route path="/privacy" element={<Legal kind="Privacy"/>}/><Route path="/terms" element={<Legal kind="Terms"/>}/><Route path="/*" element={localStorage.getItem('dukaanmitra-local-signed-out')?<Navigate to="/signin" replace/>:<Workspace/>}/></Routes><ExportDialog/></>
+ return <><Routes><Route path="/home" element={<Landing/>}/><Route path="/start" element={<ProfileSetup onFinish={()=>setIntro(false)}/>}/><Route path="/signin" element={<Suspense fallback={<div className="legal-page"><Logo large/><Notice>Please wait…</Notice></div>}><CloudSignIn/></Suspense>}/><Route path="/privacy" element={<Legal kind="Privacy"/>}/><Route path="/terms" element={<Legal kind="Terms"/>}/><Route path="/*" element={localStorage.getItem('dukaanmitra-local-signed-out')?<Navigate to="/signin" replace/>:<Workspace/>}/></Routes><ExportDialog/></>
 }

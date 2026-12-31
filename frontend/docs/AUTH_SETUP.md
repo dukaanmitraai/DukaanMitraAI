@@ -1,0 +1,27 @@
+# Approved authentication pilot (Google + Email OTP)
+
+**No SMS. No paid plans or purchases.** A signed-in cloud account is deliberately separate from the browser-only fictional workspace. It currently supports a private business profile, not account-synced accounting, files, payments, real subscriptions, deletion or live owner admin. Never use the local demo for real financial records. Existing sample data remains unchanged.
+
+## Current deliverables
+- Pinned Supabase JS SDK; Google OAuth uses PKCE, fixed same-origin callback, server-verified user identity, sessionStorage for per-tab persistence across reload/redirect. No service keys in client, no fabricated login/OTP.
+- Email OTP is a separate optional provider; the app requires a Cloudflare Turnstile site key and passes a challenge token to Supabase. Backend CAPTCHA enforcement must also be enabled. Client resend wait is convenience only; enforce server rates.
+- Separate profile table `dm_customer_profiles`, tenant RLS by verified Supabase user ID, column-specific INSERT/UPDATE grants, no plan/roles, server date, no anonymous access. See `backend-starter/customer-profile.sql`. Run cross-tenant tests before enabling an authentication flag. Never automatically import demo records.
+- Supabase project: mxfgqgosnaehwzdswjgh (existing Free organization). Restored Free project and applied profile schema; cross-tenant role tests passed with test users rolled back. Security advisor clean after restricting public execution of an existing event-trigger-only function. Check status and existing schema before applying SQL to any other environment. Treat all accounts as customers; the owner console is still a separate protected service.
+
+## Activate Google (free)
+1. You need access to the correct Google Cloud account and Supabase project as authorized owner. Create or select the DukaanMitraAI Google Cloud project **without enabling billing**.
+2. Google Auth Platform: set app name, support email, consent audience and required domain/privacy details. Only request openid, email, profile. For testing, allow only explicitly authorized tester emails.
+3. Create a Web OAuth Client. Google authorized JavaScript origins: actual app origin. Authorized redirect URI: `https://mxfgqgosnaehwzdswjgh.supabase.co/auth/v1/callback`.
+4. Supabase Authentication > Sign In / Providers > Google: set Client ID and Client Secret securely in the provider dashboard, enable Google. Keep secret out of Git, VITE variables and chat. Disable phone and anonymous login if not already disabled.
+5. Supabase Authentication > URL Configuration: set site URL to approved app origin, allow exact callback `https://dukaanmitraai-frontend.vercel.app/` for preview/testing if using that existing app; add actual Cloudflare Pages custom origin once created. No wildcard redirects.
+6. Set public build config on hosting (see .env.example): `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` (only sb_publishable_ key), `VITE_AUTH_GOOGLE_ENABLED=true`. After successful real login and isolation test, use approved production domain. Existing paid services must not be purchased.
+
+## Activate Email OTP (free allowance)
+1. Connect a **verified sender domain you own** to Resend; use free plan and confirm actual daily/monthly quota. If no domain already exists, Google-only may be the ₹0 route until owner approves domain expense. Do not misuse Gmail SMTP or public test addresses for production.
+2. Configure Supabase Authentication custom SMTP using Resend credentials entered directly in dashboard; set From address on verified domain. Supabase default sender is restricted to team addresses; never claim public email delivery with it.
+3. Update **both** Confirm signup and Magic link / OTP templates to contain the six-digit `{{ .Token }}` code (not just magic link). Set token length to six, email confirmations enabled, OTP expiry e.g. 300s, resend interval at least 60s, project email limit at most 4/hour initially (below 100/day if running continually); monitor Resend quota and configure provider safeguards. Disable unauthorized sign-in providers. 
+4. Create a Cloudflare Turnstile free widget restricted to the approved app hostnames. In Supabase Auth > Protection, enable CAPTCHA with Turnstile secret. Never put this secret into client code. Use only public site key in `VITE_TURNSTILE_SITE_KEY`; `VITE_AUTH_EMAIL_ENABLED=true` only once actual email delivery and OTP verification have been tested.
+5. Verify new signup and existing account codes, expiration, wrong code, resend rate limit, blocked CAPTCHA, sign out, account switch, no unauthenticated profile access, no cross-customer access. Code requested is sent by backend, never generated locally. Account phone is not verified.
+
+## Next production work
+Add authenticated tenant-scoped ledgers/transactions, inventory, bills private storage, backup/restore and versioned migrations; backend-validated rules and quotas; audited account deletion with session revocation; subscription webhook signature and idempotency; owner-only server-accessible metadata (not customer records); live security audit and enrolled owner laptop verification. Cloudflare deployment separate; don't publish owner bundle publicly. The earlier owner draft requires zone-level client certificate plus Access identity; Cloudflare Access-specific mTLS requires a paid plan, so verify free zone-level availability before real rollout or keep the admin unavailable. No infrastructure upgrades without owner's explicit approval.

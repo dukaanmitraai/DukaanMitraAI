@@ -102,3 +102,6 @@ The frontend stores data only in localStorage and bill images in IndexedDB. Late
 ## v4 — Simple and Advanced workspace / owner console
 Simple mode is default, with daily actions, sales, udhari, stock, customer records, date history and growth links. Advanced mode restores the entire dashboard and sidebar. Mode is persisted locally; Show all tools and global search keep other features accessible. Public admin preview removed.
 Run npm run dev:owner for separate, fictional local owner console. npm run build:owner builds production dist-owner, no sample dataset. It requires a verified same-origin backend; customer dist never includes the owner UI. See docs/backend-starter/README.md and docs/CLOUDFLARE_DEPLOYMENT.md.
+
+## Customer authentication pilot
+Google OAuth and email OTP replace the proposed SMS flow. See [activation and testing guide](docs/AUTH_SETUP.md). Public provider flags default to false. The cloud account profile is separate from local fictional demo records and no paid plans, payment enforcement, owner device enrollment or accounting cloud sync are activated by this build.

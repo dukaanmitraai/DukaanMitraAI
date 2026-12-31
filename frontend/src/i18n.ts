@@ -984,6 +984,43 @@ See verified business benefits|सत्यापित व्यापार �
 Reconnect with customers|ग्राहकों से फिर संपर्क करें|ग्राहकांशी पुन्हा संपर्क साधा|Customers se dobara sampark karein
 See business performance|व्यापार की प्रगति देखें|व्यवसायाची प्रगती पहा|Business ki progress dekhein
 Frontend demo v4.0|फ्रंटएंड डेमो v4.0|फ्रंटएंड डेमो v4.0|Frontend demo v4.0
+Continue with Google|Google से लॉगिन करें|Google ने लॉगिन करा|Google se login karein
+Email OTP sign-in|ईमेल OTP से लॉगिन|ईमेल OTP ने लॉगिन|Email OTP se login
+Your cloud account|आपका क्लाउड खाता|तुमचे क्लाउड खाते|Aapka cloud account
+Your verified sign-in and private business profile.|आपका सत्यापित लॉगिन और निजी व्यापार प्रोफ़ाइल।|तुमचे पडताळलेले लॉगिन आणि खासगी व्यवसाय प्रोफाइल.|Aapka verified login aur private business profile.
+Signed in with a verified account|सत्यापित खाते से लॉगिन हुआ|पडताळलेल्या खात्याने लॉगिन झाले|Verified account se login hua
+Cloud profile pilot only. Billing, stock, transactions, file backup and subscription payments are not connected to this account yet. Do not enter real accounting records in the local demo.|केवल क्लाउड प्रोफ़ाइल परीक्षण। बिलिंग, स्टॉक, लेनदेन, बैकअप और सदस्यता भुगतान अभी इस खाते से नहीं जुड़े हैं। डेमो में असली हिसाब न डालें।|फक्त क्लाउड प्रोफाइल चाचणी. बिलिंग, साठा, व्यवहार, बॅकअप आणि सदस्यत्वाचे पैसे अजून खात्याशी जोडलेले नाहीत. डेमोमध्ये खरी नोंद करू नका.|Abhi cloud profile ka pilot hai. Billing, stock, transactions, file backup aur subscription payments account se connect nahi hue hain. Demo mein asli hisaab na daalein.
+Loading your cloud profile…|आपकी क्लाउड प्रोफ़ाइल लोड हो रही है…|तुमचे क्लाउड प्रोफाइल लोड होत आहे…|Aapka cloud profile load ho raha hai…
+Contact phone (not verified)|संपर्क नंबर (सत्यापित नहीं)|संपर्क क्रमांक (पडताळलेला नाही)|Contact number (verified nahi)
+Save cloud profile|क्लाउड प्रोफ़ाइल सहेजें|क्लाउड प्रोफाइल जतन करा|Cloud profile save karein
+Business profile saved securely in your account.|व्यापार प्रोफ़ाइल आपके खाते में सुरक्षित सहेजी गई।|व्यवसाय प्रोफाइल तुमच्या खात्यात सुरक्षित जतन झाले.|Business profile aapke account mein save ho gaya.
+Sign out of cloud account|क्लाउड खाते से लॉगआउट|क्लाउड खात्यातून लॉगआउट|Cloud account se logout karein
+For cloud account deletion, contact support. Financial records in your local demo are separate.|क्लाउड खाता हटाने के लिए सहायता से संपर्क करें। स्थानीय डेमो के रिकॉर्ड अलग हैं।|क्लाउड खाते हटवण्यासाठी मदतीशी संपर्क साधा. स्थानिक डेमोच्या नोंदी वेगळ्या आहेत.|Cloud account delete karne ke liye support se contact karein. Local demo records alag hain.
+Could not load cloud profile. Please reload and try again.|क्लाउड प्रोफ़ाइल लोड नहीं हुई। फिर से कोशिश करें।|क्लाउड प्रोफाइल लोड झाले नाही. पुन्हा प्रयत्न करा.|Cloud profile load nahi hua. Reload karke dobara try karein.
+Could not save cloud profile. Please try again.|क्लाउड प्रोफ़ाइल सहेजी नहीं गई। फिर से कोशिश करें।|क्लाउड प्रोफाइल जतन झाले नाही. पुन्हा प्रयत्न करा.|Cloud profile save nahi hua. Dobara try karein.
+Could not sign out. Please try again.|लॉगआउट नहीं हुआ। फिर से कोशिश करें।|लॉगआउट झाले नाही. पुन्हा प्रयत्न करा.|Logout nahi hua. Dobara try karein.
+Checking secure sign-in|सुरक्षित लॉगिन की जाँच|सुरक्षित लॉगिन तपासत आहोत|Secure login check ho raha hai
+Please wait…|कृपया प्रतीक्षा करें…|कृपया प्रतीक्षा करा…|Thoda intezaar karein…
+Welcome to DukaanMitraAI|DukaanMitraAI में स्वागत है|DukaanMitraAI मध्ये स्वागत आहे|DukaanMitraAI mein swagat hai
+Sign in without SMS charges.|बिना SMS शुल्क के लॉगिन करें।|SMS शुल्काशिवाय लॉगिन करा.|SMS charges ke bina login karein.
+Could not verify your session. Please sign in again.|आपका सत्र सत्यापित नहीं हुआ। फिर लॉगिन करें।|तुमचे सत्र पडताळले नाही. पुन्हा लॉगिन करा.|Session verify nahi hua. Dobara login karein.
+Cloud sign-in is prepared but not activated yet. Provider configuration is pending. No email or OTP is collected in this demo.|क्लाउड लॉगिन तैयार है लेकिन अभी सक्रिय नहीं है। सेवा सेटअप बाकी है। डेमो में ईमेल या OTP नहीं लिया जाता।|क्लाउड लॉगिन तयार आहे पण अजून सुरू नाही. सेवा सेटअप बाकी आहे. डेमोमध्ये ईमेल किंवा OTP घेतला जात नाही.|Cloud login ready hai, abhi active nahi. Provider setup baaki hai. Demo mein email ya OTP nahi liya jaata.
+OR|या|किंवा|YA
+Email address|ईमेल पता|ईमेल पत्ता|Email address
+Resend email code|ईमेल कोड फिर भेजें|ईमेल कोड पुन्हा पाठवा|Email code dobara bhejein
+Get login code on email|ईमेल पर लॉगिन कोड पाएँ|ईमेलवर लॉगिन कोड मिळवा|Email par login code paayein
+Check your inbox for the login code.|लॉगिन कोड के लिए ईमेल देखें।|लॉगिन कोडसाठी ईमेल पहा.|Login code ke liye email check karein.
+Six-digit email code|छह अंकों का ईमेल कोड|सहा अंकी ईमेल कोड|6 digit email code
+Verify email code|ईमेल कोड सत्यापित करें|ईमेल कोड पडताळा|Email code verify karein
+Google or email confirms your account, not your mobile number. No SMS is sent.|Google या ईमेल आपके खाते की पुष्टि करते हैं, मोबाइल नंबर की नहीं। SMS नहीं भेजा जाता।|Google किंवा ईमेल खात्याची पुष्टी करतात, मोबाइल क्रमांकाची नाही. SMS पाठवला जात नाही.|Google ya email account verify karta hai, mobile number nahi. SMS nahi bheja jaata.
+Google sign-in could not start. Please try again.|Google लॉगिन शुरू नहीं हुआ। फिर कोशिश करें।|Google लॉगिन सुरू झाले नाही. पुन्हा प्रयत्न करा.|Google login shuru nahi hua. Dobara try karein.
+Could not send a login code. Check the email or try again later.|लॉगिन कोड नहीं भेजा जा सका। ईमेल जाँचें या बाद में कोशिश करें।|लॉगिन कोड पाठवता आला नाही. ईमेल तपासा किंवा नंतर प्रयत्न करा.|Login code nahi bhej paaye. Email check karein ya baad mein try karein.
+Code invalid or expired. Check the code or request a new one.|कोड गलत या समाप्त हो गया। नया कोड मँगाएँ या जाँचें।|कोड चुकीचा किंवा कालबाह्य आहे. कोड तपासा किंवा नवीन मागवा.|Code galat ya expire ho gaya. Check karein ya naya code mangayein.
+Security check unavailable. Reload or use Google Sign-in.|सुरक्षा जाँच उपलब्ध नहीं है। रीलोड करें या Google लॉगिन करें।|सुरक्षा तपासणी उपलब्ध नाही. रीलोड करा किंवा Google लॉगिन करा.|Security check available nahi. Reload karein ya Google login use karein.
+Explore without signing in|बिना लॉगिन के देखें|लॉगिनशिवाय पहा|Bina login ke explore karein
+Use fictional demo data only. Your local demo is not synced to a cloud account.|केवल काल्पनिक डेमो डेटा इस्तेमाल करें। स्थानीय डेमो क्लाउड खाते से सिंक नहीं है।|फक्त काल्पनिक डेमो डेटा वापरा. स्थानिक डेमो क्लाउड खात्याशी सिंक नाही.|Sirf sample demo data use karein. Local demo cloud account se sync nahi hai.
+This mobile number is for contact only. Open Sign-in to access the separate cloud account.|यह मोबाइल नंबर केवल संपर्क के लिए है। क्लाउड खाते के लिए लॉगिन खोलें।|हा मोबाइल क्रमांक फक्त संपर्कासाठी आहे. क्लाउड खात्यासाठी लॉगिन उघडा.|Mobile number sirf contact ke liye hai. Alag cloud account ke liye login kholein.
+This is your local demo workspace. Google Sign-in and Email OTP are available on the separate cloud sign-in page once activated. Your demo records are not uploaded.|यह स्थानीय डेमो है। सक्रिय होने पर Google लॉगिन और ईमेल OTP अलग क्लाउड लॉगिन पेज पर मिलेंगे। डेमो रिकॉर्ड अपलोड नहीं होते।|हा स्थानिक डेमो आहे. सक्रिय झाल्यावर Google लॉगिन आणि ईमेल OTP वेगळ्या क्लाउड लॉगिन पेजवर मिळतील. डेमो नोंदी अपलोड होत नाहीत.|Yeh local demo hai. Activate hone par Google aur Email OTP alag cloud login page par milenge. Demo records upload nahi hote.
 `.trim().split('\n')
 const dict=new Map<string,[string,string,string]>()
 for(const row of entries){const [key,hi,mr,hinglish]=row.split('|');if(key&&hi&&mr)dict.set(key,[hi,mr,hinglish||key])}
