@@ -1,6 +1,7 @@
 import {useT,translate} from './i18n'
+import {SUPPORT_EMAIL,supportGmailUrl,supportMailtoUrl} from './support'
 import {useEffect,useState} from 'react'
-import {ArrowRight,ArrowLeft,ShieldCheck,Phone,Mail,LogOut,Trash2,UserRound,CheckCircle2,Camera} from 'lucide-react'
+import {ArrowRight,ArrowLeft,ShieldCheck,Phone,Mail,LogOut,Trash2,UserRound,CheckCircle2,Camera,Copy,ExternalLink} from 'lucide-react'
 import {useNavigate,useSearchParams,Link} from 'react-router-dom'
 import {Logo,Field,Notice,Panel,Modal,PageHeader} from './components'
 import {useBusiness,uid} from './store'
@@ -18,7 +19,23 @@ const slides=[
 const categories=['Footwear','Clothing','Hardware','Electrical','Mobile & electronics','Furniture','Kirana','Agro','Food & beverage','Services','Other']
 export function BrandAvatar({profile,className=''}:{profile:Profile;className?:string}){return <span className={'business-avatar '+className}><img className="brand-avatar-img" alt={profile.logo?profile.business+' logo':'DukaanMitraAI'} src={profile.logo||'/assets/intro-icon.webp'}/></span>}
 export function LogoInput({logo,onChange}:{logo?:string;onChange:(s:string)=>void}){const _ui=useT();const [error,setError]=useState(''),[busy,setBusy]=useState(false);return <div className="logo-input"><span className="business-avatar-large"><img className="brand-avatar-img" alt={_ui("Business logo preview")} src={logo||'/assets/intro-icon.webp'}/></span><div className="flex-1 min-w-0"><label className="block font-semibold text-sm mb-1">{_ui("Business logo (optional)")}</label><input type="file" aria-label={_ui("Upload business logo")} className="input-control" accept="image/png,image/jpeg" disabled={busy} onChange={async e=>{const f=e.target.files?.[0];if(!f)return;setError('');setBusy(true);try{onChange(await readLogo(f))}catch(x){setError((x as Error).message)}finally{setBusy(false)}}}/><small className="muted">{_ui("PNG or JPG · optional · resized on device")}</small>{logo&&<button type="button" className="small-link block" onClick={()=>onChange('')}>{_ui("Remove custom logo")}</button>}{error&&<p role="alert" className="error-text">{error}</p>}</div></div>}
-export function SupportContact(){const _ui=useT();return <Panel title="Customer support" sub="Need help with DukaanMitraAI? Contact our team directly."><div className="p-5 space-y-3"><a className="support-link" href="tel:+917558694908"><Phone size={21}/><div><strong>{_ui("Call support")}</strong><small>+91 7558694908</small></div></a><a className="support-link" href="mailto:dukaanmitraai@gmail.com"><Mail size={21}/><div><strong>{_ui("Email support")}</strong><small>dukaanmitraai@gmail.com</small></div></a><a className="btn secondary w-full" href="https://wa.me/917558694908" target="_blank" rel="noreferrer">{_ui("Chat on WhatsApp")}</a></div></Panel>}
+export function SupportContact(){
+ const t=useT(),[copyStatus,setCopyStatus]=useState<'idle'|'copied'|'failed'>('idle')
+ async function copyEmail(){try{await navigator.clipboard.writeText(SUPPORT_EMAIL);setCopyStatus('copied')}catch{setCopyStatus('failed')}}
+ return <Panel title="Customer support" sub="Need help with DukaanMitraAI? Contact our team directly."><div className="p-5 space-y-3">
+  <a className="support-link" href="tel:+917558694908"><Phone size={21}/><div><strong>{t("Call support")}</strong><small>+91 7558694908</small></div></a>
+  <div className="support-email-box"><div className="support-email-heading"><Mail size={21}/><div><strong>{t("Email support")}</strong><small>{SUPPORT_EMAIL}</small></div></div>
+   <div className="support-email-actions">
+    <a className="btn primary" href={supportGmailUrl} target="_blank" rel="noopener noreferrer">{t("Open Gmail")}<ExternalLink size={15}/></a>
+    <a className="btn secondary" href={supportMailtoUrl}>{t("Open email app")}</a>
+    <button type="button" className="btn secondary" onClick={copyEmail}><Copy size={15}/>{t("Copy email address")}</button>
+   </div>
+   <small className="muted">{t("Gmail opens a draft in your browser. You can also use your email app or copy the address.")}</small>
+   {copyStatus!=='idle'&&<small role="status" className="support-copy-status">{t(copyStatus==='copied'?"Email address copied":"Could not copy. Select the email address above and copy it manually.")}</small>}
+  </div>
+  <a className="btn secondary w-full" href="https://wa.me/917558694908" target="_blank" rel="noreferrer">{t("Chat on WhatsApp")}</a>
+ </div></Panel>
+}
 export function WelcomeFlow({onFinish}:{onFinish:()=>void}){const _ui=useT();const [step,setStep]=useState(0),[phase,setPhase]=useState<'slides'|'brand'|'profile'>('slides');const {data,profile}=useBusiness();const [lang,setLang]=useState<Language>('Hinglish');const navigate=useNavigate()
  useEffect(()=>{if(phase!=='brand')return;profile({...data.profile,language:lang});const time=setTimeout(()=>setPhase('profile'),window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:1400);return()=>clearTimeout(time)},[phase])
  const finish=()=>{localStorage.setItem(INTRO_KEY,'1');localStorage.removeItem('dukaanmitra-local-signed-out');onFinish();navigate('/dashboard')}

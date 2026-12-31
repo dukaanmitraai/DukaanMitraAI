@@ -958,6 +958,12 @@ Bill photo archive & manual entry|बिल फोटो संग्रह औ�
 Opening balance|शुरुआती शेष|सुरुवातीची शिल्लक|Opening balance
 Payment received|भुगतान प्राप्त|देयक प्राप्त|Payment mila
 Payment sent|भुगतान भेजा गया|देयक पाठवले|Payment bheja
+Open Gmail|Gmail खोलें|Gmail उघडा|Gmail kholein
+Open email app|ईमेल ऐप खोलें|ईमेल अ‍ॅप उघडा|Email app kholein
+Copy email address|ईमेल पता कॉपी करें|ईमेल पत्ता कॉपी करा|Email address copy karein
+Email address copied|ईमेल पता कॉपी हो गया|ईमेल पत्ता कॉपी झाला|Email address copy ho gaya
+Could not copy. Select the email address above and copy it manually.|कॉपी नहीं हुआ। ऊपर दिया ईमेल पता चुनकर कॉपी करें।|कॉपी करता आले नाही. वरील ईमेल पत्ता निवडून कॉपी करा.|Copy nahi hua. Upar diya email address select karke copy karein.
+Gmail opens a draft in your browser. You can also use your email app or copy the address.|Gmail आपके ब्राउज़र में ड्राफ़्ट खोलता है। अपना ईमेल ऐप भी खोल सकते हैं या पता कॉपी कर सकते हैं।|Gmail ब्राउझरमध्ये मसुदा उघडते. ईमेल अ‍ॅप वापरा किंवा पत्ता कॉपी करा.|Gmail browser mein draft kholta hai. Email app bhi use kar sakte hain ya address copy karein.
 `.trim().split('\n')
 const dict=new Map<string,[string,string,string]>()
 for(const row of entries){const [key,hi,mr,hinglish]=row.split('|');if(key&&hi&&mr)dict.set(key,[hi,mr,hinglish||key])}
