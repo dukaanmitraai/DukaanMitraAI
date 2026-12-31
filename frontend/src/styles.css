@@ -325,3 +325,23 @@
 .cloud-success{display:flex;gap:8px;align-items:center;font-weight:600;color:#15803d}
 [data-theme=dark] .cloud-success{color:#6ee7a7}
 .cloud-challenge{min-height:66px;max-width:100%;overflow:auto}
+
+/* Sign-in panels live outside the workspace theme overrides. */
+.cloud-auth-wrap .panel-header h2 {
+  color: var(--dm-text);
+  font-size: 1.125rem;
+  line-height: 1.4;
+  font-weight: 750;
+  letter-spacing: normal;
+}
+.cloud-auth-wrap .btn:disabled {
+  opacity: 1;
+  color: var(--dm-secondary);
+  background: var(--dm-surface);
+  border: 1px dashed var(--dm-secondary);
+  box-shadow: none;
+}
+.cloud-auth-wrap .btn:disabled .google-g,
+.cloud-auth-top .small-link { color: var(--dm-accent); }
+.cloud-auth-wrap .cloud-auth-divider { color: var(--dm-secondary); }
+.cloud-auth-wrap p.muted + .btn { margin-top: 12px; }
