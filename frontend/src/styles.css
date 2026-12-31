@@ -345,3 +345,22 @@
 .cloud-auth-top .small-link { color: var(--dm-accent); }
 .cloud-auth-wrap .cloud-auth-divider { color: var(--dm-secondary); }
 .cloud-auth-wrap p.muted + .btn { margin-top: 12px; }
+
+/* Keep photo and manual entry aligned with their panel headings. */
+.bill-section { padding: 12px 17px 18px; }
+.bill-section .field > input { min-width: 0; height: 44px; }
+.bill-section .form-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.bill-section .scan-upload { position: relative; min-width: 0; justify-content: center; cursor: pointer; }
+.bill-section .scan-upload input[type=file] {
+  position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer;
+}
+.bill-section .scan-upload:focus-within { outline: 2px solid var(--dm-accent); outline-offset: 2px; }
+.field .party-picker .searchbox { min-height: 44px; padding: 0 11px; }
+.field .party-picker .searchbox input {
+  min-height: 0; padding: 0; background: transparent; border: 0; box-shadow: none;
+}
+.party-picker .party-options button { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .bill-section { padding: 10px 13px 15px; }
+  .bill-section .form-grid, .bill-section .file-input-grid { grid-template-columns: minmax(0,1fr); }
+}
