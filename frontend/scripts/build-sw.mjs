@@ -3,7 +3,7 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 const root='dist'
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.isDirectory()?walk(path.join(dir,x.name)):[path.join(dir,x.name)])}
-const files=walk(root).filter(x=>!x.endsWith('sw.js')&&!x.endsWith('_redirects'))
+const files=walk(root).filter(x=>!x.endsWith('sw.js')&&!x.endsWith('_redirects')&&!x.endsWith('_headers'))
 const revision=crypto.createHash('sha256');for(const file of files.sort())revision.update(fs.readFileSync(file))
 const cache='dukaanmitra-'+revision.digest('hex').slice(0,12)
 const paths=files.map(x=>'./'+path.relative(root,x).replaceAll('\\','/'));const urls=['./',...paths.filter(x=>!x.startsWith('./ocr/'))];const optional=paths.filter(x=>x.startsWith('./ocr/'))

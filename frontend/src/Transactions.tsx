@@ -1,7 +1,7 @@
 import { PartyPicker } from './PartyPicker'
 import {requestExport} from './Exports'
-import {useState} from 'react'
-import {Link} from 'react-router-dom'
+import {useEffect,useState} from 'react'
+import {Link,useSearchParams} from 'react-router-dom'
 import {Receipt,ShoppingCart,IndianRupee,Wallet,Printer,Plus,Trash2,Download,MessageCircle,Truck,Clock3} from 'lucide-react'
 import {useBusiness,uid,isoDate,money,dateLabel,csvExport} from './store'
 import {balance,totals,sumRecords,round} from './business'
@@ -28,6 +28,7 @@ export function whatsapp(phone:string,message:string){
 }
 export function Transactions({kind}:{kind:'Sale'|'Purchase'}){
  const t=useT(),{data}=useBusiness(),[open,setOpen]=useState(false),[view,setView]=useState<Transaction|null>(null),[query,setQuery]=useState(''),[month,setMonth]=useState(isoDate().slice(0,7)),[day,setDay]=useState('')
+ const [params,setParams]=useSearchParams();useEffect(()=>{if(params.get('new')==='1'){setOpen(true);const next=new URLSearchParams(params);next.delete('new');setParams(next,{replace:true})}},[params,setParams]);
  const all=data.transactions.filter(x=>x.kind===kind&&(day?x.date===day:!month||x.date.startsWith(month)))
  const rows=all.filter(x=>(x.partyName+' '+x.id+' '+x.items.map(i=>i.name).join(' ')).toLowerCase().includes(query.toLowerCase()))
  const sums=sumRecords(all),isSale=kind==='Sale'

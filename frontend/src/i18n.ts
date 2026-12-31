@@ -964,6 +964,26 @@ Copy email address|ईमेल पता कॉपी करें|ईमेल
 Email address copied|ईमेल पता कॉपी हो गया|ईमेल पत्ता कॉपी झाला|Email address copy ho gaya
 Could not copy. Select the email address above and copy it manually.|कॉपी नहीं हुआ। ऊपर दिया ईमेल पता चुनकर कॉपी करें।|कॉपी करता आले नाही. वरील ईमेल पत्ता निवडून कॉपी करा.|Copy nahi hua. Upar diya email address select karke copy karein.
 Gmail opens a draft in your browser. You can also use your email app or copy the address.|Gmail आपके ब्राउज़र में ड्राफ़्ट खोलता है। अपना ईमेल ऐप भी खोल सकते हैं या पता कॉपी कर सकते हैं।|Gmail ब्राउझरमध्ये मसुदा उघडते. ईमेल अ‍ॅप वापरा किंवा पत्ता कॉपी करा.|Gmail browser mein draft kholta hai. Email app bhi use kar sakte hain ya address copy karein.
+Billing|बिलिंग|बिलिंग|Billing
+Workspace mode|कार्य मोड|कार्य पद्धत|Workspace mode
+Simple mode|आसान मोड|सोपा मोड|Simple mode
+Advanced mode|विस्तृत मोड|प्रगत मोड|Advanced mode
+Switch to Advanced mode|विस्तृत मोड खोलें|प्रगत मोड उघडा|Advanced mode kholein
+Switch to Simple mode|आसान मोड खोलें|सोपा मोड उघडा|Simple mode kholein
+Show all tools|सभी टूल देखें|सर्व साधने पहा|Saare tools dekhein
+Show fewer tools|कम टूल देखें|कमी साधने पहा|Kam tools dekhein
+Business history|व्यापार का रिकॉर्ड|व्यवसायाचा इतिहास|Business history
+What would you like to do?|आप क्या करना चाहेंगे?|तुम्हाला काय करायचे आहे?|Aap kya karna chahte hain?
+Record a sale|बिक्री दर्ज करें|विक्री नोंदवा|Sale record karein
+Record a purchase|खरीद दर्ज करें|खरेदी नोंदवा|Purchase record karein
+Record or collect payments|भुगतान दर्ज करें या लें|देयक नोंदवा किंवा वसूल करा|Payment record ya collect karein
+Check or update stock|स्टॉक देखें या बदलें|स्टॉक पहा किंवा बदला|Stock dekhein ya update karein
+Find customer details|ग्राहक की जानकारी खोजें|ग्राहकाची माहिती शोधा|Customer details dhoondhein
+Save a bill photo|बिल की फोटो सहेजें|बिलाचा फोटो जतन करा|Bill ka photo save karein
+See verified business benefits|सत्यापित व्यापार लाभ देखें|पडताळलेले व्यावसायिक फायदे पहा|Verified business benefits dekhein
+Reconnect with customers|ग्राहकों से फिर संपर्क करें|ग्राहकांशी पुन्हा संपर्क साधा|Customers se dobara sampark karein
+See business performance|व्यापार की प्रगति देखें|व्यवसायाची प्रगती पहा|Business ki progress dekhein
+Frontend demo v4.0|फ्रंटएंड डेमो v4.0|फ्रंटएंड डेमो v4.0|Frontend demo v4.0
 `.trim().split('\n')
 const dict=new Map<string,[string,string,string]>()
 for(const row of entries){const [key,hi,mr,hinglish]=row.split('|');if(key&&hi&&mr)dict.set(key,[hi,mr,hinglish||key])}

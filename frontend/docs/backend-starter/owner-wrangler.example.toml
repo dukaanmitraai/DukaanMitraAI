@@ -1,0 +1,18 @@
+# Copy to separate backend repository and review before deploy.
+name = "dukaanmitra-owner"
+main = "owner-worker.mjs"
+compatibility_date = "2026-12-31"
+workers_dev = false
+preview_urls = false
+[assets]
+directory = "./dist-owner"
+binding = "ASSETS"
+run_worker_first = true
+[vars]
+OWNER_HOST = "REPLACE_WITH_OWNER_HOST"
+ACCESS_ISSUER = "REPLACE_WITH_ACCESS_TEAM_ISSUER"
+ACCESS_AUD = "REPLACE_WITH_ACCESS_AUDIENCE"
+OWNER_SUB = "REPLACE_WITH_OWNER_IDENTITY_SUBJECT"
+LAPTOP_CERT_SHA256 = "REPLACE_WITH_PINNED_CERT_FINGERPRINT"
+SUPABASE_URL = "REPLACE_WITH_PROJECT_URL"
+# SUPABASE_SERVICE_ROLE_KEY must be added as Worker secret; never in Git or frontend.
