@@ -219,7 +219,7 @@ Other verified benefit|अन्य सत्यापित लाभ|इतर
 Subscription value|सदस्यता का मूल्य|सदस्यतेचे मूल्य|Subscription value
 Monthly subscription (₹)|मासिक सदस्यता (₹)|मासिक सदस्यता (₹)|Monthly subscription (₹)
 Recorded benefit / fee|दर्ज लाभ / शुल्क|नोंदवलेला लाभ / शुल्क|Recorded benefit / fee
-Based on entered evidence, not guaranteed returns.|दर्ज प्रमाण पर आधारित, लाभ की गारंटी नहीं।|नोंदवलेल्या पुराव्यावर आधारित, परताव्याची हमी नाही.|Darj pramaan par aadhaarit, laabh kee gaarantee naheen.
+Based on entered evidence, not guaranteed returns.|दर्ज प्रमाण पर आधारित, लाभ की गारंटी नहीं।|नोंदवलेल्या पुराव्यावर आधारित, परताव्याची हमी नाही.|Aapke diye evidence par based hai; profit ki guarantee nahi.
 Verified benefit log|सत्यापित लाभ रिकॉर्ड|पडताळलेला लाभ नोंदवही|Verified benefit log
 Evidence / reference|प्रमाण / संदर्भ|पुरावा / संदर्भ|Evidence / reference
 Category|श्रेणी|श्रेणी|Category
@@ -249,7 +249,7 @@ Glow|चमक|चमक|Glow
 Download PNG|PNG डाउनलोड|PNG डाउनलोड|Png download karein
 Save contact|संपर्क सहेजें|संपर्क जतन करा|Contact save karein
 Share|साझा करें|शेअर करा|Share
-Card details copied.|कार्ड विवरण कॉपी हुआ।|कार्ड तपशील कॉपी झाले.|Kaard vivaran kॉpee huaa.
+Card details copied.|कार्ड विवरण कॉपी हुआ।|कार्ड तपशील कॉपी झाले.|Card details copy ho gayi hain.
 Powered by DukaanMitra AI|DukaanMitra AI द्वारा|DukaanMitra AI द्वारे|Powered by DukaanMitra AI
 Choose bill photo|बिल की फ़ोटो चुनें|बिलाचा फोटो निवडा|Bill photo chunein
 Select an image|छवि चुनें|प्रतिमा निवडा|An image chunein
@@ -269,7 +269,7 @@ Paid (demo)|भुगतान (डेमो)|भरणा (डेमो)|Paid (
 Real credits issued|वास्तविक क्रेडिट जारी|प्रत्यक्ष क्रेडिट जारी|Real credits issued
 Invite a business|व्यापार को आमंत्रित करें|व्यवसायाला आमंत्रित करा|Invite a business
 Copy referral link|रेफरल लिंक कॉपी करें|रेफरल लिंक कॉपी करा|Referral link copy karein
-Referral link copied.|रेफरल लिंक कॉपी हुई।|रेफरल लिंक कॉपी झाली.|Repharal link kॉpee huee.
+Referral link copied.|रेफरल लिंक कॉपी हुई।|रेफरल लिंक कॉपी झाली.|Referral link copy ho gaya hai.
 Founder Growth|फाउंडर ग्रोथ|फाउंडर ग्रोथ|Founder Growth
 Proposed founder offer|प्रस्तावित संस्थापक ऑफ़र|प्रस्तावित संस्थापक ऑफर|Proposed founder offer
 Limited first 50 businesses · 12-month price protection · 7-day sample-data demo.|पहले 50 व्यापार · 12 माह तय दर · 7 दिन नमूना डेमो।|पहिले 50 व्यवसाय · 12 महिने निश्चित किंमत · 7 दिवस नमुना डेमो.|Pahale 50 business · 12 maah tay dar · 7 din namoonaa demo.
@@ -396,31 +396,31 @@ Select demo plan|डेमो प्लान चुनें|डेमो य�
 Confirm demo plan|डेमो प्लान पुष्टि|डेमो योजना निश्चित करा|Demo plan confirm karein
 Coming later|जल्द आ रहा है|लवकरच येत आहे|Coming later
 Try the demo|डेमो आज़माएँ|डेमो वापरा|Demo try karein
-Smart billing and sales|स्मार्ट बिलिंग और बिक्री|स्मार्ट बिलिंग व विक्री|Smart billing and sales
-Purchase and supplier management|खरीद और आपूर्तिकर्ता प्रबंधन|खरेदी व पुरवठादार व्यवस्थापन|Purchase and supplier management
-Udhari and payment tracking|उधारी और भुगतान रिकॉर्ड|उधारी व देयक मागोवा|Udhari and payment tracking
-Basic inventory and GST records|बेसिक स्टॉक और जीएसटी रिकॉर्ड|मूलभूत साठा व जीएसटी नोंदी|Basic inventory and GST records
+Smart billing and sales|स्मार्ट बिलिंग और बिक्री|स्मार्ट बिलिंग व विक्री|Smart billing aur sales
+Purchase and supplier management|खरीद और आपूर्तिकर्ता प्रबंधन|खरेदी व पुरवठादार व्यवस्थापन|Kharidi aur supplier ka hisaab
+Udhari and payment tracking|उधारी और भुगतान रिकॉर्ड|उधारी व देयक मागोवा|Udhari aur payments track karein
+Basic inventory and GST records|बेसिक स्टॉक और जीएसटी रिकॉर्ड|मूलभूत साठा व जीएसटी नोंदी|Stock aur GST ka basic hisaab
 Digital business card|डिजिटल व्यापार कार्ड|डिजिटल व्यवसाय कार्ड|Digital business card
 Manual WhatsApp sharing|मैनुअल WhatsApp शेयरिंग|स्वहस्ते WhatsApp शेअरिंग|Manual WhatsApp sharing
 Basic reports|बेसिक रिपोर्ट|मूलभूत अहवाल|Basic reports
-Everything in Starter|स्टार्टर के सभी फीचर|स्टार्टरची सर्व वैशिष्ट्ये|Everything in Starter
+Everything in Starter|स्टार्टर के सभी फीचर|स्टार्टरची सर्व वैशिष्ट्ये|Starter ke saare features
 Everything in Growth|ग्रोथ के सभी फीचर|ग्रोथची सर्व वैशिष्ट्ये|Everything in Growth
-Business Action Centre & Impact Report|कार्य केंद्र और लाभ रिपोर्ट|कृती केंद्र व लाभ अहवाल|Kaary kendr aur laabh riport
+Business Action Centre & Impact Report|कार्य केंद्र और लाभ रिपोर्ट|कृती केंद्र व लाभ अहवाल|Zaroori kaam aur Monthly Impact Report
 DemandRadar & QuotePilot|माँग और कोटेशन प्रबंधन|मागणी व दरपत्रक व्यवस्थापन|DemandRadar & QuotePilot
 StockRescue & BusinessDNA|स्टॉक और व्यापार ज्ञान|साठा व व्यवसाय ज्ञान|StockRescue & BusinessDNA
-Retention and statistical forecasting|ग्राहक संबंध और अनुमान|ग्राहक संबंध व सांख्यिक अंदाज|Retention and statistical forecasting
+Retention and statistical forecasting|ग्राहक संबंध और अनुमान|ग्राहक संबंध व सांख्यिक अंदाज|Customers ko wapas laayein aur sales forecast dekhein
 Local bill scanner beta|स्थानीय बिल स्कैनर बीटा|स्थानिक बिल स्कॅनर बीटा|Local bill scanner beta
-Advanced reports and business score|उन्नत रिपोर्ट और व्यापार स्कोर|प्रगत अहवाल व व्यवसाय गुणांकन|Advanced reports and business score
+Advanced reports and business score|उन्नत रिपोर्ट और व्यापार स्कोर|प्रगत अहवाल व व्यवसाय गुणांकन|Advanced reports aur business score
 Multi-branch management|कई शाखाओं का प्रबंधन|अनेक शाखांचे व्यवस्थापन|Multi-branch management
 Staff permissions|कर्मचारी अनुमतियाँ|कर्मचारी परवानग्या|Staff permissions
 Priority support|प्राथमिक सहायता|प्राधान्य मदत|Priority support
-12-month price protection|12 महीने निश्चित कीमत|12 महिने निश्चित किंमत|12-month price protection
-Initial setup assistance|शुरुआती सेटअप सहायता|प्रारंभिक सेटअप मदत|Initial setup assistance
-Samples only; no real account|केवल नमूना, वास्तविक खाता नहीं|केवळ नमुना, प्रत्यक्ष खाते नाही|Samples only; no real account
+12-month price protection|12 महीने निश्चित कीमत|12 महिने निश्चित किंमत|12 mahine price fix rahega
+Initial setup assistance|शुरुआती सेटअप सहायता|प्रारंभिक सेटअप मदत|Shuruat mein setup ki madad
+Samples only; no real account|केवल नमूना, वास्तविक खाता नहीं|केवळ नमुना, प्रत्यक्ष खाते नाही|Sirf sample data, asli account nahi
 7-day sample-data demo|7 दिन नमूना डेमो|7 दिवस नमुना डेमो|7-day sample-data demo
 Explore all local modules|सभी स्थानीय फीचर देखें|सर्व स्थानिक फीचर पहा|Explore all local modules
-No payment collected|कोई भुगतान नहीं|देयक घेतले नाही|No payment collected
-Demo only. No payment, no cloud sync.|केवल डेमो। भुगतान या क्लाउड सिंक नहीं।|केवळ डेमो. देयक वा क्लाउड सिंक नाही.|Keval demo. payment yaa klaaud sink naheen.
+No payment collected|कोई भुगतान नहीं|देयक घेतले नाही|Koi payment nahi li gayi
+Demo only. No payment, no cloud sync.|केवल डेमो। भुगतान या क्लाउड सिंक नहीं।|केवळ डेमो. देयक वा क्लाउड सिंक नाही.|Sirf demo. Koi payment ya cloud sync nahi.
 Data is stored on this device only.|डेटा केवल इस डिवाइस पर है।|डेटा फक्त या डिव्हाइसवर आहे.|Data sirf is device par save hai.
 Search workspace|कार्यस्थल खोजें|कार्यक्षेत्र शोधा|Workspace khojein
 Business settings|व्यापार सेटिंग्स|व्यवसाय सेटिंग्ज|Business settings
@@ -428,30 +428,30 @@ Profile settings|प्रोफ़ाइल सेटिंग्स|प्र�
 Manage demo plan|डेमो प्लान प्रबंधित करें|डेमो योजना व्यवस्थापित करा|Manage demo plan
 Exit to website|वेबसाइट पर जाएँ|वेबसाइटवर जा|Exit to website
 Manage your business profile and local demo data.|व्यापार प्रोफ़ाइल और स्थानीय डेमो डेटा प्रबंधित करें।|व्यवसाय प्रोफाइल व स्थानिक डेमो डेटा व्यवस्थापित करा.|Apna business profile aur local demo data manage karein.
-Your daily priorities, automatically generated from local business data.|स्थानीय व्यापार डेटा से दैनिक प्राथमिकताएँ।|स्थानिक व्यवसाय डेटावर आधारित दैनंदिन प्राधान्ये.|Local business detaa se dainik praathamikataaen.
-Record sales, create bills and update stock in one step.|बिक्री, बिल और स्टॉक एक साथ दर्ज करें।|विक्री, बिल व साठा एकत्र नोंदवा.|Bikri, bil aur stॉk ek saath darj karen.
-Record supplier purchases and update stock cost automatically.|आपूर्तिकर्ता खरीद और स्टॉक लागत अपडेट करें।|पुरवठादार खरेदी व साठा किंमत नोंदवा.|Aapoortikartaa khareed aur stॉk laagat apadet karen.
-Track outstanding balances and record partial settlements without double-counting sales.|बकाया और आंशिक भुगतान दर्ज करें, बिक्री दोबारा न गिनें।|बाकी व अंशतः भरणा नोंदवा, विक्री दुबार मोजू नका.|Bakaayaa aur aanshik payment darj karen, bikri dobaaraa n ginen.
-Keep supplier details, order reminders and compare recorded purchase rates.|आपूर्तिकर्ता, खरीद अनुस्मारक और दर तुलना।|पुरवठादार, खरेदी स्मरणपत्रे व दर तुलना.|Aapoortikartaa, khareed anusmaarak aur dar tulanaa.
-Review recorded taxes and export a summary for your accountant.|दर्ज कर देखें और अकाउंटेंट के लिए रिपोर्ट डाउनलोड करें।|नोंदवलेले कर पहा व लेखापालासाठी अहवाल डाउनलोड करा.|Darj kar dekhein aur akaauntent ke lie riport daaunalod karen.
-See the value your business has verified, separately from estimated sales opportunities.|सत्यापित लाभ और अनुमानित अवसर अलग देखें।|पडताळलेला लाभ व अंदाजित संधी वेगळ्या पहा.|Satyaapit laabh aur anumaanit avasar alag dekhein.
-Identify customers who have not purchased recently and follow up with consent.|हाल में खरीद नहीं करने वाले ग्राहकों से सहमति के साथ संपर्क करें।|अलीकडे खरेदी न केलेल्या ग्राहकांशी संमतीने संपर्क करा.|Haal men khareed naheen karane vaale customeron se sahamati ke saath sanpark karen.
-A transparent statistical forecast from your recorded sales.|दर्ज बिक्री पर आधारित सांख्यिक अनुमान।|नोंदवलेल्या विक्रीवर आधारित सांख्यिक अंदाज.|Darj bikri par aadhaarit saankhyik anumaan.
-Create a digital visiting card using your business profile.|व्यापार प्रोफ़ाइल से डिजिटल कार्ड बनाएँ।|व्यवसाय प्रोफाइलवरून डिजिटल कार्ड तयार करा.|Business prophaail se dijital kaard banayen.
-Extract printed English text from a bill image on your device.|डिवाइस पर बिल का प्रिंटेड अंग्रेज़ी टेक्स्ट निकालें।|डिव्हाइसवर बिलातील छापील इंग्रजी मजकूर काढा.|Divaais par bil kaa printed angrejee tekst nikaalen.
-Track business introductions and preview founder membership.|रेफरल और संस्थापक सदस्यता डेमो देखें।|रेफरल व संस्थापक सदस्यता डेमो पहा.|Repharal aur sansthaapak sadasyataa demo dekhein.
+Your daily priorities, automatically generated from local business data.|स्थानीय व्यापार डेटा से दैनिक प्राथमिकताएँ।|स्थानिक व्यवसाय डेटावर आधारित दैनंदिन प्राधान्ये.|Aapke device par saved business data se roz ke zaroori kaam automatically dikhenge.
+Record sales, create bills and update stock in one step.|बिक्री, बिल और स्टॉक एक साथ दर्ज करें।|विक्री, बिल व साठा एकत्र नोंदवा.|Ek hi step mein sale record karein, bill banayein aur stock update karein.
+Record supplier purchases and update stock cost automatically.|आपूर्तिकर्ता खरीद और स्टॉक लागत अपडेट करें।|पुरवठादार खरेदी व साठा किंमत नोंदवा.|Supplier ki kharidi record karein aur stock cost automatically update karein.
+Track outstanding balances and record partial settlements without double-counting sales.|बकाया और आंशिक भुगतान दर्ज करें, बिक्री दोबारा न गिनें।|बाकी व अंशतः भरणा नोंदवा, विक्री दुबार मोजू नका.|Baaki udhari aur partial payments record karein. Sale do baar count nahi hogi.
+Keep supplier details, order reminders and compare recorded purchase rates.|आपूर्तिकर्ता, खरीद अनुस्मारक और दर तुलना।|पुरवठादार, खरेदी स्मरणपत्रे व दर तुलना.|Supplier details, order reminders aur kharidi ke rates ek jagah dekhein.
+Review recorded taxes and export a summary for your accountant.|दर्ज कर देखें और अकाउंटेंट के लिए रिपोर्ट डाउनलोड करें।|नोंदवलेले कर पहा व लेखापालासाठी अहवाल डाउनलोड करा.|GST records dekhein aur accountant ke liye report download karein.
+See the value your business has verified, separately from estimated sales opportunities.|सत्यापित लाभ और अनुमानित अवसर अलग देखें।|पडताळलेला लाभ व अंदाजित संधी वेगळ्या पहा.|Business ke confirmed fayde aur estimated sales ke mauke alag-alag dekhein.
+Identify customers who have not purchased recently and follow up with consent.|हाल में खरीद नहीं करने वाले ग्राहकों से सहमति के साथ संपर्क करें।|अलीकडे खरेदी न केलेल्या ग्राहकांशी संमतीने संपर्क करा.|Jo customers kaafi din se nahi aaye, unki permission se follow-up karein.
+A transparent statistical forecast from your recorded sales.|दर्ज बिक्री पर आधारित सांख्यिक अनुमान।|नोंदवलेल्या विक्रीवर आधारित सांख्यिक अंदाज.|Aapki recorded sales ke hisaab se future sales ka estimate.
+Create a digital visiting card using your business profile.|व्यापार प्रोफ़ाइल से डिजिटल कार्ड बनाएँ।|व्यवसाय प्रोफाइलवरून डिजिटल कार्ड तयार करा.|Apni business profile se digital visiting card banayein.
+Extract printed English text from a bill image on your device.|डिवाइस पर बिल का प्रिंटेड अंग्रेज़ी टेक्स्ट निकालें।|डिव्हाइसवर बिलातील छापील इंग्रजी मजकूर काढा.|Apne device par bill ki photo se printed English text nikaalein.
+Track business introductions and preview founder membership.|रेफरल और संस्थापक सदस्यता डेमो देखें।|रेफरल व संस्थापक सदस्यता डेमो पहा.|Referrals track karein aur Founder membership ka demo dekhein.
 Action Centre|कार्य केंद्र|कृती केंद्र|Action Centre
 Customer retention|ग्राहक संबंध|ग्राहक संबंध|Customers ko wapas laayein
 Growth Studio|विकास स्टूडियो|वाढ स्टुडिओ|Growth Studio
 Won enquiry value|सफल पूछताछ मूल्य|यशस्वी चौकशी मूल्य|Won enquiry value
 months|महीने|महिने|months
 No discount assumed|कोई छूट नहीं|सवलत गृहीत नाही|No discount assumed
-Daily business management|दैनिक व्यापार प्रबंधन|दैनंदिन व्यवसाय व्यवस्थापन|Daily business management
-Business management and growth|व्यापार प्रबंधन और विकास|व्यवसाय व्यवस्थापन व वाढ|Business management and growth
-Limited first 50 businesses|पहले 50 व्यापार|पहिले 50 व्यवसाय|Limited first 50 businesses
-Simple, affordable packages for every stage of your business.|व्यापार के हर चरण के लिए किफायती प्लान।|व्यवसायाच्या प्रत्येक टप्प्यासाठी परवडणाऱ्या योजना.|Business ke har charan ke lie kiphaayatee plaan.
-Preview only. Proposed first 50 founder businesses, {monthly}/month for 12 months. Prices exclude applicable GST. No payment is collected or plan enforced in this local demo.|केवल डेमो। पहले 50 फाउंडर व्यापारों के लिए 12 माह {monthly}/माह। लागू जीएसटी अलग। भुगतान या प्लान लागू नहीं होता।|केवळ डेमो. पहिल्या 50 फाउंडर व्यवसायांसाठी 12 महिने {monthly}/महिना. लागू जीएसटी वेगळा. देयक किंवा योजना लागू होत नाही.|Keval demo. pahale 50 phaaundar businesson ke lie 12 maah {monthly}/maah. laagoo jeeesatee alag. payment yaa plaan laagoo naheen hotaa.
-Choose your interface language.|अपनी भाषा चुनें।|तुमची भाषा निवडा.|Apni interface language chunein.
+Daily business management|दैनिक व्यापार प्रबंधन|दैनंदिन व्यवसाय व्यवस्थापन|Roz ka business sambhalein
+Business management and growth|व्यापार प्रबंधन और विकास|व्यवसाय व्यवस्थापन व वाढ|Business sambhalein aur badhayein
+Limited first 50 businesses|पहले 50 व्यापार|पहिले 50 व्यवसाय|Pehle 50 businesses ke liye
+Simple, affordable packages for every stage of your business.|व्यापार के हर चरण के लिए किफायती प्लान।|व्यवसायाच्या प्रत्येक टप्प्यासाठी परवडणाऱ्या योजना.|Business ke har stage ke liye simple aur affordable plans.
+Preview only. Proposed first 50 founder businesses, {monthly}/month for 12 months. Prices exclude applicable GST. No payment is collected or plan enforced in this local demo.|केवल डेमो। पहले 50 फाउंडर व्यापारों के लिए 12 माह {monthly}/माह। लागू जीएसटी अलग। भुगतान या प्लान लागू नहीं होता।|केवळ डेमो. पहिल्या 50 फाउंडर व्यवसायांसाठी 12 महिने {monthly}/महिना. लागू जीएसटी वेगळा. देयक किंवा योजना लागू होत नाही.|Sirf preview. Pehle 50 Founder businesses ke liye 12 mahine tak {monthly}/month ka proposed offer. Applicable GST extra. Demo mein payment nahi li jaati aur plan lagu nahi hota.
+Choose your interface language.|अपनी भाषा चुनें।|तुमची भाषा निवडा.|App ki language chunein.
 GSTIN (optional)|जीएसटीआईएन (वैकल्पिक)|जीएसटीआयएन (ऐच्छिक)|GSTIN (optional)
 UPI ID (optional)|यूपीआई आईडी (वैकल्पिक)|यूपीआय आयडी (ऐच्छिक)|UPI ID (optional)
 SMART BILLING|स्मार्ट बिलिंग|स्मार्ट बिलिंग|SMART BILLING
@@ -472,8 +472,8 @@ Follow-up date|फ़ॉलो-अप तारीख|पाठपुराव�
 Total enquiries|कुल पूछताछ|एकूण चौकशी|Total enquiries
 Pending|बाकी|प्रलंबित|Pending
 All enquiries|सभी पूछताछ|सर्व चौकशी|All enquiries
-Search customer or product|ग्राहक या उत्पाद खोजें|ग्राहक किंवा वस्तू शोधा|Customer or product khojein
-Delete enquiry?|पूछताछ हटाएँ?|चौकशी हटवायची?|Enquiry? delete karein
+Search customer or product|ग्राहक या उत्पाद खोजें|ग्राहक किंवा वस्तू शोधा|Customer ya product khojein
+Delete enquiry?|पूछताछ हटाएँ?|चौकशी हटवायची?|Enquiry delete karein?
 Manage enquiries|पूछताछ प्रबंधित करें|चौकशी व्यवस्थापित करा|Manage enquiries
 Your follow-up queue|आपकी फ़ॉलो-अप सूची|तुमची पाठपुरावा यादी|Your follow-up queue
 Due|देय|देय|Due
@@ -507,42 +507,42 @@ Won enquiries|सफल पूछताछ|यशस्वी चौकशी|Wo
 Current healthy stock|वर्तमान स्वस्थ स्टॉक|सध्याचा चांगला साठा|Current healthy stock
 Closed enquiry conversion|बंद पूछताछ रूपांतरण|बंद चौकशी रूपांतरण|Closed enquiry conversion
 Healthy stock ratio|स्वस्थ स्टॉक अनुपात|चांगल्या साठ्याचे प्रमाण|Healthy stock ratio
-Sales minus recorded cost; excludes expenses|बिक्री घटा लागत; खर्च शामिल नहीं|विक्री वजा खर्च किंमत; इतर खर्च वगळले|Bikri ghataa laagat; kharch shaamil naheen
+Sales minus recorded cost; excludes expenses|बिक्री घटा लागत; खर्च शामिल नहीं|विक्री वजा खर्च किंमत; इतर खर्च वगळले|Sales mein se recorded product cost ghata kar; doosre kharche shamil nahi.
 Not verified ITC|सत्यापित ITC नहीं|पडताळलेला ITC नाही|Not verified ITC
 Transactions are saved locally with item and price snapshots.|लेनदेन और उत्पाद मूल्य स्थानीय रूप से सहेजे जाते हैं।|व्यवहार व वस्तू किंमती स्थानिकरित्या जतन होतात.|Transactions device par item aur price details ke saath save hoti hain.
-Record your first sale or purchase to see it here.|पहली बिक्री या खरीद दर्ज करें।|पहिली विक्री किंवा खरेदी नोंदवा.|Pahalee bikri yaa khareed darj karen.
-Demo records only. No GST portal integration or verified tax invoice. Credit recovery is recorded separately.|केवल डेमो रिकॉर्ड। जीएसटी पोर्टल या सत्यापित कर बिल नहीं। उधारी वसूली अलग है।|केवळ डेमो नोंदी. जीएसटी पोर्टल वा पडताळलेले कर बिल नाही. उधारी वसुली वेगळी.|Keval demo rikॉrd. jeeesatee portal yaa satyaapit kar bil naheen. udhaaree vasoolee alag hai.
-Stock, transaction and linked balances update together.|स्टॉक, लेनदेन और संबंधित बकाया एक साथ अपडेट होते हैं।|साठा, व्यवहार व संबंधित बाकी एकत्र अद्ययावत होतात.|Stॉk, lenaden aur sanbandhit bakaayaa ek saath apadet hote hain.
-Demonstration record — not a validated tax invoice.|डेमो रिकॉर्ड — सत्यापित कर बिल नहीं।|डेमो नोंद — पडताळलेले कर बिल नाही.|Demo rikॉrd — satyaapit kar bil naheen.
-For existing debts only; do not duplicate unpaid invoices.|केवल पुराने बकाया; बिल दोबारा दर्ज न करें।|फक्त जुन्या बाकी; बिल दुबार नोंदवू नका.|Keval puraane bakaayaa; bil dobaaraa darj n karen.
-Latest recorded discounted unit price per supplier; excludes taxes and delivery.|आपूर्तिकर्ता की नवीनतम छूट वाली दर; कर और डिलीवरी अलग।|पुरवठादाराची नवीनतम सवलतीची दर; कर व वाहतूक वगळली.|Aapoortikartaa kee naveenatam chhoot vaalee dar; kar aur dileevaree alag.
+Record your first sale or purchase to see it here.|पहली बिक्री या खरीद दर्ज करें।|पहिली विक्री किंवा खरेदी नोंदवा.|Pehli sale ya kharidi record karein, yahan dikh jayegi.
+Demo records only. No GST portal integration or verified tax invoice. Credit recovery is recorded separately.|केवल डेमो रिकॉर्ड। जीएसटी पोर्टल या सत्यापित कर बिल नहीं। उधारी वसूली अलग है।|केवळ डेमो नोंदी. जीएसटी पोर्टल वा पडताळलेले कर बिल नाही. उधारी वसुली वेगळी.|Sirf demo records. GST portal integration ya verified tax invoice nahi. Udhari ki recovery alag record hoti hai.
+Stock, transaction and linked balances update together.|स्टॉक, लेनदेन और संबंधित बकाया एक साथ अपडेट होते हैं।|साठा, व्यवहार व संबंधित बाकी एकत्र अद्ययावत होतात.|Stock, transactions aur linked baaki balances ek saath update hote hain.
+Demonstration record — not a validated tax invoice.|डेमो रिकॉर्ड — सत्यापित कर बिल नहीं।|डेमो नोंद — पडताळलेले कर बिल नाही.|Demo record — verified tax invoice nahi hai.
+For existing debts only; do not duplicate unpaid invoices.|केवल पुराने बकाया; बिल दोबारा दर्ज न करें।|फक्त जुन्या बाकी; बिल दुबार नोंदवू नका.|Sirf purani udhari ke liye. Unpaid bills dobara record na karein.
+Latest recorded discounted unit price per supplier; excludes taxes and delivery.|आपूर्तिकर्ता की नवीनतम छूट वाली दर; कर और डिलीवरी अलग।|पुरवठादाराची नवीनतम सवलतीची दर; कर व वाहतूक वगळली.|Har supplier ka latest recorded discount ke baad per-unit rate. Tax aur delivery extra.
 No purchase rates yet|अभी खरीद दर नहीं|अद्याप खरेदी दर नाही|No purchase rates yet
-Enter purchases from suppliers to compare prices.|दर तुलना के लिए खरीद दर्ज करें।|दर तुलनेसाठी खरेदी नोंदवा.|Dar tulanaa ke lie khareed darj karen.
-This is a record summary only, not GST liability, eligible ITC, filing, or a validated invoice. Consult your accountant.|केवल रिकॉर्ड सारांश, जीएसटी दायित्व या फाइलिंग नहीं। अकाउंटेंट से संपर्क करें।|केवळ नोंद सारांश, जीएसटी दायित्व वा फाइलिंग नाही. लेखापालाचा सल्ला घ्या.|Keval rikॉrd saaraansh, jeeesatee daayitv yaa phaailing naheen. akaauntent se sanpark karen.
-Open a record to take action. Alerts clear when the underlying record is updated.|कार्रवाई के लिए रिकॉर्ड खोलें। अपडेट होने पर सूचना हटेगी।|कृतीसाठी नोंद उघडा. नोंद अद्ययावत झाल्यावर सूचना हटेल.|Kaarravaaee ke lie rikॉrd kholen. apadet hone par soochanaa hategee.
-Smart insights use transparent business rules, not a paid AI model. Review each recommendation before acting.|सुझाव नियमों पर आधारित हैं, पेड AI नहीं। कार्रवाई से पहले जाँचें।|सूचना नियमांवर आधारित आहेत, पेड AI नाही. कृतीपूर्वी तपासा.|Sujhaav niyamon par aadhaarit hain, ped AI naheen. kaarravaaee se pahale jaanchen.
-Only owner-confirmed entries, not automated attribution.|केवल मालिक द्वारा सत्यापित प्रविष्टियाँ।|फक्त मालकाने पडताळलेल्या नोंदी.|Keval maalik dvaaraa satyaapit pravishtiyaan.
-Use incremental gross profit or actual savings, not total sales or recovered debt. Do not record the same benefit twice.|वास्तविक बचत या अतिरिक्त सकल लाभ दर्ज करें; बिक्री या वसूली नहीं। दोबारा दर्ज न करें।|प्रत्यक्ष बचत किंवा अतिरिक्त स्थूल नफा नोंदवा; विक्री किंवा वसुली नाही. दुबार नोंदवू नका.|Vaastavik bachat yaa atirikt sakal laabh darj karen; bikri yaa vasoolee naheen. dobaaraa darj n karen.
-Record actual savings or incremental profit when you can confirm it.|पुष्टि होने पर वास्तविक बचत या अतिरिक्त लाभ दर्ज करें।|खात्री झाल्यावर प्रत्यक्ष बचत वा अतिरिक्त नफा नोंदवा.|Pushti hone par vaastavik bachat yaa atirikt laabh darj karen.
-Enter a benefit you can substantiate with a bill, enquiry or other evidence.|बिल या प्रमाण से साबित होने वाला लाभ दर्ज करें।|बिल किंवा पुराव्यावरून पडताळता येणारा लाभ नोंदवा.|Bil yaa pramaan se saabit hone vaalaa laabh darj karen.
-Segments use last recorded purchase date. Contacted dates are recorded manually.|अंतिम खरीद की तारीख के आधार पर समूह। संपर्क तारीख स्वयं दर्ज करें।|शेवटच्या खरेदी तारखेवर आधारित गट. संपर्क तारीख स्वतः नोंदवा.|Antim khareed kee taareekh ke aadhaar par samooh. sanpark taareekh svayan darj karen.
-This tracks your shop customers. Platform-wide subscription retention requires the secure backend and is not simulated as real data.|यह दुकान के ग्राहक हैं। प्लेटफ़ॉर्म सदस्यता ट्रैकिंग के लिए बैकएंड आवश्यक है।|हे दुकानाचे ग्राहक आहेत. प्लॅटफॉर्म सदस्यता मागोव्यासाठी बॅकएंड आवश्यक.|Yah dukaan ke customer hain. pletaphॉrm sadasyataa traiking ke lie baikend aavashyak hai.
-Recorded net sales before GST over four complete seven-day periods.|चार पूरे सप्ताह की जीएसटी पूर्व शुद्ध बिक्री।|चार पूर्ण आठवड्यांची जीएसटीपूर्व निव्वळ विक्री.|Chaar poore saptaah kee jeeesatee poorv shuddh bikri.
-Record sales on at least seven distinct days in the last 28 complete days to unlock a basic forecast.|अनुमान के लिए पिछले 28 दिनों में कम से कम सात दिन बिक्री दर्ज करें।|अंदाजासाठी मागील 28 दिवसांत किमान सात दिवस विक्री नोंदवा.|Anumaan ke lie pichhale 28 dinon men kam se kam saat din bikri darj karen.
-Estimate = net sales over 28 complete days divided by 28, multiplied by forecast days. Zero-record days are included. It does not model seasonality or future market changes.|अनुमान = 28 दिनों की बिक्री / 28 × पूर्वानुमान दिन। शून्य रिकॉर्ड वाले दिन शामिल हैं। मौसम या बाजार बदलाव शामिल नहीं।|अंदाज = 28 दिवसांची विक्री / 28 × अंदाज दिवस. शून्य नोंदीचे दिवस समाविष्ट. हंगाम वा बाजार बदल समाविष्ट नाही.|Anumaan = 28 dinon kee bikri / 28 × poorvaanumaan din. shoony rikॉrd vaale din shaamil hain. mausam yaa baajaar badalaav shaamil naheen.
-QR contains the contact details you entered. Only share information you want to make public.|QR में आपका दर्ज संपर्क है। केवल सार्वजनिक जानकारी साझा करें।|QR मध्ये नोंदवलेला संपर्क आहे. फक्त सार्वजनिक माहिती शेअर करा.|QR men aapka darj sanpark hai. keval saarvajanik jaankari saajhaa karen.
-Local OCR: no image upload to an AI service. First scan downloads the OCR engine. Handwriting and non-English text may be inaccurate. Verify before using the result.|स्थानीय OCR: छवि किसी AI सेवा पर नहीं जाती। पहली बार स्कैनर डाउनलोड होगा। हस्तलिखित और गैर-अंग्रेज़ी टेक्स्ट गलत हो सकता है। जाँच करें।|स्थानिक OCR: प्रतिमा AI सेवेला पाठवली जात नाही. पहिल्या स्कॅनवेळी स्कॅनर डाउनलोड होईल. हस्तलिखित व इंग्रजीतर मजकूर चुकीचा असू शकतो. तपासा.|Local OCR: chhavi kisee AI sevaa par naheen jaatee. pahalee baar skainar daaunalod hogaa. hastalikhit aur gair-angrejee tekst galat ho sakataa hai. jaanch karen.
-Correct any errors manually; scanning does not post accounting entries.|गलतियाँ स्वयं ठीक करें; स्कैन से खाते में एंट्री नहीं होती।|चुका स्वतः दुरुस्त करा; स्कॅनने खात्यात नोंद होत नाही.|Galatiyaan svayan theek karen; skain se khaate men entree naheen hotee.
-Referral tracking is local demo only. No automatic credit, actual membership allocation or cash payout.|रेफरल केवल स्थानीय डेमो है। वास्तविक क्रेडिट, सदस्यता या भुगतान नहीं।|रेफरल फक्त स्थानिक डेमो. प्रत्यक्ष क्रेडिट, सदस्यता वा देयक नाही.|Repharal keval local demo hai. vaastavik kredit, sadasyataa yaa payment naheen.
-Actual availability and membership status require the backend.|वास्तविक उपलब्धता और सदस्यता के लिए बैकएंड आवश्यक।|प्रत्यक्ष उपलब्धता व सदस्यतेसाठी बॅकएंड आवश्यक.|Vaastavik upalabdhataa aur sadasyataa ke lie baikend aavashyak.
-Demo only. Use fictional data. Browser storage is not encrypted, authenticated or cloud-synced by the app.|केवल डेमो। काल्पनिक डेटा इस्तेमाल करें। सुरक्षित लॉगिन, एन्क्रिप्शन या क्लाउड सिंक नहीं।|केवळ डेमो. काल्पनिक डेटा वापरा. सुरक्षित लॉगिन, एन्क्रिप्शन वा क्लाउड सिंक नाही.|Keval demo. kaalpanik detaa istemaal karen. surakshit lॉgin, enkripshan yaa klaaud sink naheen.
+Enter purchases from suppliers to compare prices.|दर तुलना के लिए खरीद दर्ज करें।|दर तुलनेसाठी खरेदी नोंदवा.|Rates compare karne ke liye supplier ki kharidi record karein.
+This is a record summary only, not GST liability, eligible ITC, filing, or a validated invoice. Consult your accountant.|केवल रिकॉर्ड सारांश, जीएसटी दायित्व या फाइलिंग नहीं। अकाउंटेंट से संपर्क करें।|केवळ नोंद सारांश, जीएसटी दायित्व वा फाइलिंग नाही. लेखापालाचा सल्ला घ्या.|Yeh sirf records ki summary hai, GST liability, eligible ITC, filing ya verified invoice nahi. Apne accountant se check karein.
+Open a record to take action. Alerts clear when the underlying record is updated.|कार्रवाई के लिए रिकॉर्ड खोलें। अपडेट होने पर सूचना हटेगी।|कृतीसाठी नोंद उघडा. नोंद अद्ययावत झाल्यावर सूचना हटेल.|Kaam karne ke liye record kholein. Record update hote hi alert hat jayega.
+Smart insights use transparent business rules, not a paid AI model. Review each recommendation before acting.|सुझाव नियमों पर आधारित हैं, पेड AI नहीं। कार्रवाई से पहले जाँचें।|सूचना नियमांवर आधारित आहेत, पेड AI नाही. कृतीपूर्वी तपासा.|Smart suggestions business rules par based hain, paid AI par nahi. Har suggestion ko check karke action lein.
+Only owner-confirmed entries, not automated attribution.|केवल मालिक द्वारा सत्यापित प्रविष्टियाँ।|फक्त मालकाने पडताळलेल्या नोंदी.|Sirf owner ke confirm kiye hue entries; automatic attribution nahi.
+Use incremental gross profit or actual savings, not total sales or recovered debt. Do not record the same benefit twice.|वास्तविक बचत या अतिरिक्त सकल लाभ दर्ज करें; बिक्री या वसूली नहीं। दोबारा दर्ज न करें।|प्रत्यक्ष बचत किंवा अतिरिक्त स्थूल नफा नोंदवा; विक्री किंवा वसुली नाही. दुबार नोंदवू नका.|Sirf extra gross profit ya asli bachat record karein, total sales ya recover hui udhari nahi. Ek hi fayda dobara record na karein.
+Record actual savings or incremental profit when you can confirm it.|पुष्टि होने पर वास्तविक बचत या अतिरिक्त लाभ दर्ज करें।|खात्री झाल्यावर प्रत्यक्ष बचत वा अतिरिक्त नफा नोंदवा.|Asli bachat ya extra profit confirm hone par record karein.
+Enter a benefit you can substantiate with a bill, enquiry or other evidence.|बिल या प्रमाण से साबित होने वाला लाभ दर्ज करें।|बिल किंवा पुराव्यावरून पडताळता येणारा लाभ नोंदवा.|Aisa fayda record karein jise bill, enquiry ya doosre evidence se verify kar sakein.
+Segments use last recorded purchase date. Contacted dates are recorded manually.|अंतिम खरीद की तारीख के आधार पर समूह। संपर्क तारीख स्वयं दर्ज करें।|शेवटच्या खरेदी तारखेवर आधारित गट. संपर्क तारीख स्वतः नोंदवा.|Customer groups last recorded purchase date par based hain. Contact ki date manually record karein.
+This tracks your shop customers. Platform-wide subscription retention requires the secure backend and is not simulated as real data.|यह दुकान के ग्राहक हैं। प्लेटफ़ॉर्म सदस्यता ट्रैकिंग के लिए बैकएंड आवश्यक है।|हे दुकानाचे ग्राहक आहेत. प्लॅटफॉर्म सदस्यता मागोव्यासाठी बॅकएंड आवश्यक.|Yeh aapki dukaan ke customers ko track karta hai. DukaanMitraAI subscription retention ke liye secure backend chahiye; demo mein asli platform data nahi hai.
+Recorded net sales before GST over four complete seven-day periods.|चार पूरे सप्ताह की जीएसटी पूर्व शुद्ध बिक्री।|चार पूर्ण आठवड्यांची जीएसटीपूर्व निव्वळ विक्री.|Pichhle chaar poore 7-day periods ki net sales, GST se pehle.
+Record sales on at least seven distinct days in the last 28 complete days to unlock a basic forecast.|अनुमान के लिए पिछले 28 दिनों में कम से कम सात दिन बिक्री दर्ज करें।|अंदाजासाठी मागील 28 दिवसांत किमान सात दिवस विक्री नोंदवा.|Basic sales forecast ke liye pichhle 28 poore dinon mein kam se kam 7 alag dinon ki sales record karein.
+Estimate = net sales over 28 complete days divided by 28, multiplied by forecast days. Zero-record days are included. It does not model seasonality or future market changes.|अनुमान = 28 दिनों की बिक्री / 28 × पूर्वानुमान दिन। शून्य रिकॉर्ड वाले दिन शामिल हैं। मौसम या बाजार बदलाव शामिल नहीं।|अंदाज = 28 दिवसांची विक्री / 28 × अंदाज दिवस. शून्य नोंदीचे दिवस समाविष्ट. हंगाम वा बाजार बदल समाविष्ट नाही.|Estimate = pichhle 28 poore dinon ki net sales / 28 × forecast ke din. Bina records wale din bhi count hote hain. Seasonal demand aur future market changes ismein shamil nahi.
+QR contains the contact details you entered. Only share information you want to make public.|QR में आपका दर्ज संपर्क है। केवल सार्वजनिक जानकारी साझा करें।|QR मध्ये नोंदवलेला संपर्क आहे. फक्त सार्वजनिक माहिती शेअर करा.|QR mein aapki bhari hui contact details hain. Sirf wahi information share karein jo public karna chahte hain.
+Local OCR: no image upload to an AI service. First scan downloads the OCR engine. Handwriting and non-English text may be inaccurate. Verify before using the result.|स्थानीय OCR: छवि किसी AI सेवा पर नहीं जाती। पहली बार स्कैनर डाउनलोड होगा। हस्तलिखित और गैर-अंग्रेज़ी टेक्स्ट गलत हो सकता है। जाँच करें।|स्थानिक OCR: प्रतिमा AI सेवेला पाठवली जात नाही. पहिल्या स्कॅनवेळी स्कॅनर डाउनलोड होईल. हस्तलिखित व इंग्रजीतर मजकूर चुकीचा असू शकतो. तपासा.|Local OCR: photo AI service par upload nahi hoti. Pehli scan par OCR engine download hota hai. Handwriting ya non-English text galat ho sakta hai; use karne se pehle check karein.
+Correct any errors manually; scanning does not post accounting entries.|गलतियाँ स्वयं ठीक करें; स्कैन से खाते में एंट्री नहीं होती।|चुका स्वतः दुरुस्त करा; स्कॅनने खात्यात नोंद होत नाही.|Galtiyan manually correct karein; scan karne se accounting entry save nahi hoti.
+Referral tracking is local demo only. No automatic credit, actual membership allocation or cash payout.|रेफरल केवल स्थानीय डेमो है। वास्तविक क्रेडिट, सदस्यता या भुगतान नहीं।|रेफरल फक्त स्थानिक डेमो. प्रत्यक्ष क्रेडिट, सदस्यता वा देयक नाही.|Referral tracking sirf local demo hai. Automatic credit, asli membership allocation ya cash payout nahi hota.
+Actual availability and membership status require the backend.|वास्तविक उपलब्धता और सदस्यता के लिए बैकएंड आवश्यक।|प्रत्यक्ष उपलब्धता व सदस्यतेसाठी बॅकएंड आवश्यक.|Asli availability aur membership status ke liye backend chahiye.
+Demo only. Use fictional data. Browser storage is not encrypted, authenticated or cloud-synced by the app.|केवल डेमो। काल्पनिक डेटा इस्तेमाल करें। सुरक्षित लॉगिन, एन्क्रिप्शन या क्लाउड सिंक नहीं।|केवळ डेमो. काल्पनिक डेटा वापरा. सुरक्षित लॉगिन, एन्क्रिप्शन वा क्लाउड सिंक नाही.|Yeh sirf demo hai. Sample data use karein. Secure login, encryption aur cloud sync abhi available nahi hain.
 Bill files & manual billing|बिल फ़ाइलें और मैनुअल बिलिंग|बिल फाइल्स व मॅन्युअल बिलिंग|Bill files aur manual billing
-Export / share|निर्यात / साझा करें|निर्यात / शेअर करा|/ share export karein
-Download or share records|रिकॉर्ड डाउनलोड या साझा करें|नोंदी डाउनलोड किंवा शेअर करा|Or share records download karein
+Export / share|निर्यात / साझा करें|निर्यात / शेअर करा|Export / share karein
+Download or share records|रिकॉर्ड डाउनलोड या साझा करें|नोंदी डाउनलोड किंवा शेअर करा|Records download ya share karein
 Download file|फ़ाइल डाउनलोड करें|फाइल डाउनलोड करा|File download karein
 Share file|फ़ाइल साझा करें|फाइल शेअर करा|Share file
 Search name or phone|नाम या फ़ोन खोजें|नाव किंवा फोन शोधा|Name or phone khojein
-Account & sign-in|खाता और साइन-इन|खाते व साइन-इन|Account aur sign-in
+Account & sign-in|खाता और साइन-इन|खाते व साइन-इन|Account aur login
 Customer support|ग्राहक सहायता|ग्राहक सहाय्य|Customer support
 Business logo (optional)|व्यापार का लोगो (वैकल्पिक)|व्यवसायाचा लोगो (ऐच्छिक)|Business logo (optional)
 Store address|दुकान का पता|दुकानचा पत्ता|Dukaan ka address
@@ -600,8 +600,8 @@ Bill files|बिल फाइलें|बिल फायली|Bill files
 Impact|प्रभाव|परिणाम|Impact
 Knowledge|व्यापार ज्ञान|व्यवसाय ज्ञान|Knowledge
 Referrals|रेफरल|रेफरल|Referrals
-Amounts are recorded bill totals, not profit. Payment entries exclude amounts paid at billing. Latest statuses and notes are shown; historical stock snapshots and deleted records are not reconstructed.|राशियाँ बिल की कुल रकम हैं, लाभ नहीं। भुगतान प्रविष्टियों में बिल के समय का भुगतान शामिल नहीं है। नवीनतम स्थिति और नोट्स दिखते हैं; पुराना स्टॉक और हटाए गए रिकॉर्ड पुनर्निर्मित नहीं होते।|रक्कम बिलाची एकूण रक्कम आहे, नफा नाही. देयक नोंदींमध्ये बिल करताना भरलेली रक्कम नाही. सध्याची स्थिती आणि टिपा दाखवल्या आहेत; जुना साठा आणि हटवलेल्या नोंदी पुन्हा तयार होत नाहीत.|Raashiyaan bil kee kul rakam hain, laabh naheen. payment pravishtiyon men bil ke samay kaa payment shaamil naheen hai. naveenatam sthiti aur nots dikhate hain; puraanaa stॉk aur hataae ge rikॉrd punarnirmit naheen hote.
-Bill file storage is unavailable. Other records are still shown.|बिल फाइल संग्रह उपलब्ध नहीं है। अन्य रिकॉर्ड दिख रहे हैं।|बिल फाइल संग्रह उपलब्ध नाही. इतर नोंदी दिसत आहेत.|Bil phaail storage upalabdh naheen hai. any rikॉrd dikh rahe hain.
+Amounts are recorded bill totals, not profit. Payment entries exclude amounts paid at billing. Latest statuses and notes are shown; historical stock snapshots and deleted records are not reconstructed.|राशियाँ बिल की कुल रकम हैं, लाभ नहीं। भुगतान प्रविष्टियों में बिल के समय का भुगतान शामिल नहीं है। नवीनतम स्थिति और नोट्स दिखते हैं; पुराना स्टॉक और हटाए गए रिकॉर्ड पुनर्निर्मित नहीं होते।|रक्कम बिलाची एकूण रक्कम आहे, नफा नाही. देयक नोंदींमध्ये बिल करताना भरलेली रक्कम नाही. सध्याची स्थिती आणि टिपा दाखवल्या आहेत; जुना साठा आणि हटवलेल्या नोंदी पुन्हा तयार होत नाहीत.|Amounts recorded bill totals hain, profit nahi. Payment entries mein bill banate waqt paid amount shamil nahi hai. Latest status aur notes dikhte hain; purane stock snapshots aur delete kiye records dobara nahi bante.
+Bill file storage is unavailable. Other records are still shown.|बिल फाइल संग्रह उपलब्ध नहीं है। अन्य रिकॉर्ड दिख रहे हैं।|बिल फाइल संग्रह उपलब्ध नाही. इतर नोंदी दिसत आहेत.|Bill file storage abhi available nahi hai. Doosre records abhi bhi dikh rahe hain.
 Close navigation|मेनू बंद करें|मेनू बंद करा|Menu band karein
 Access your business on the go.|कहीं भी अपना व्यापार संभालें।|कुठूनही व्यवसाय सांभाळा.|Kahin bhi apna business sambhalein.
 Close menu overlay|मेनू बंद करें|मेनू बंद करा|Menu band karein
@@ -758,7 +758,7 @@ Marked lost by staff|स्टाफ द्वारा छूटी चिह�
 Above reorder point and sold in last 90 days|रीऑर्डर सीमा से ऊपर और पिछले 90 दिन में बिका|पुनर्खरेदी मर्यादेपेक्षा अधिक व मागील 90 दिवसांत विकले|Reorder point se upar aur pichhle 90 din mein bika
 Shown in workspace and quotations|कार्यस्थल और कोटेशन में दिखता है|कार्यक्षेत्र व दरपत्रकात दिसते|Workspace aur quotation mein dikhega
 Account|खाता|खाते|Account
-Account, sign-in & profile deletion|खाता, साइन-इन और प्रोफ़ाइल हटाना|खाते, साइन-इन व प्रोफाइल हटवणे|Account, sign-in aur profile deletion
+Account, sign-in & profile deletion|खाता, साइन-इन और प्रोफ़ाइल हटाना|खाते, साइन-इन व प्रोफाइल हटवणे|Account, login aur profile delete karein
 Local demo workspace|स्थानीय डेमो कार्यस्थल|स्थानिक डेमो कार्यक्षेत्र|Local demo workspace
 Export / share business records|व्यापार रिकॉर्ड एक्सपोर्ट / शेयर करें|व्यवसाय नोंदी एक्सपोर्ट / शेअर करा|Business records export / share karein
 This replaces or removes all local records and bill photos. Download backups and original photos first.|सभी स्थानीय रिकॉर्ड और बिल फोटो बदलेंगे या हटेंगे। पहले बैकअप और मूल फोटो डाउनलोड करें।|सर्व स्थानिक नोंदी व बिल फोटो बदलतील किंवा हटतील. आधी बॅकअप व मूळ फोटो डाउनलोड करा.|Saare local records aur bill photos replace ya delete honge. Pehle backup aur photos download karein.
