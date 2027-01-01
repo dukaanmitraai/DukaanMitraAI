@@ -1021,6 +1021,23 @@ Explore without signing in|बिना लॉगिन के देखें|�
 Use fictional demo data only. Your local demo is not synced to a cloud account.|केवल काल्पनिक डेमो डेटा इस्तेमाल करें। स्थानीय डेमो क्लाउड खाते से सिंक नहीं है।|फक्त काल्पनिक डेमो डेटा वापरा. स्थानिक डेमो क्लाउड खात्याशी सिंक नाही.|Sirf sample demo data use karein. Local demo cloud account se sync nahi hai.
 This mobile number is for contact only. Open Sign-in to access the separate cloud account.|यह मोबाइल नंबर केवल संपर्क के लिए है। क्लाउड खाते के लिए लॉगिन खोलें।|हा मोबाइल क्रमांक फक्त संपर्कासाठी आहे. क्लाउड खात्यासाठी लॉगिन उघडा.|Mobile number sirf contact ke liye hai. Alag cloud account ke liye login kholein.
 This is your local demo workspace. Google Sign-in and Email OTP are available on the separate cloud sign-in page once activated. Your demo records are not uploaded.|यह स्थानीय डेमो है। सक्रिय होने पर Google लॉगिन और ईमेल OTP अलग क्लाउड लॉगिन पेज पर मिलेंगे। डेमो रिकॉर्ड अपलोड नहीं होते।|हा स्थानिक डेमो आहे. सक्रिय झाल्यावर Google लॉगिन आणि ईमेल OTP वेगळ्या क्लाउड लॉगिन पेजवर मिळतील. डेमो नोंदी अपलोड होत नाहीत.|Yeh local demo hai. Activate hone par Google aur Email OTP alag cloud login page par milenge. Demo records upload nahi hote.
+Cloud pilot|क्लाउड परीक्षण|क्लाउड चाचणी|Cloud pilot
+Saved to cloud|क्लाउड में सेव हुआ|क्लाउडमध्ये जतन केले|Cloud mein save hua
+Saving…|सेव हो रहा है…|जतन करत आहे…|Save ho raha hai…
+Save failed|सेव नहीं हुआ|जतन झाले नाही|Save nahi hua
+Checking connection|कनेक्शन जाँच रहे हैं|कनेक्शन तपासत आहोत|Connection check ho raha hai
+Newer version available|नया डेटा उपलब्ध है|नवीन नोंदी उपलब्ध आहेत|Naya data available hai
+Conflicting edits|दूसरे डिवाइस पर भी बदलाव हुए हैं|दुसऱ्या डिव्हाइसवरही बदल झाले आहेत|Doosre device par bhi changes hue hain
+Unsaved changes. Export before reloading.|बदलाव सेव नहीं हुए। रीलोड करने से पहले एक्सपोर्ट करें।|बदल जतन झाले नाहीत. पुन्हा लोड करण्यापूर्वी निर्यात करा.|Changes save nahi hue. Reload se pehle export karein.
+Export|निर्यात करें|निर्यात करा|Export karein
+Retry|दोबारा कोशिश करें|पुन्हा प्रयत्न करा|Phir try karein
+Reload|फिर लोड करें|पुन्हा लोड करा|Reload karein
+Use test data only.|सिर्फ़ परीक्षण डेटा डालें।|फक्त चाचणीसाठी माहिती भरा.|Sirf test data daalein.
+Previous versions|पिछले संस्करण|मागील आवृत्त्या|Purane versions
+Restore|वापस लाएँ|पुनर्संचयित करा|Restore karein
+Replace current records with this version?|मौजूदा रिकॉर्ड की जगह यह संस्करण लाएँ?|सध्याच्या नोंदींऐवजी ही आवृत्ती वापरायची का?|Abhi ke records ko is version se replace karein?
+Cloud pilot. Your records and bill photos will be stored in your account. Use test data only.|आपके रिकॉर्ड और बिल की तस्वीरें खाते में सेव होंगी। सिर्फ़ परीक्षण डेटा डालें।|नोंदी आणि बिलांचे फोटो खात्यात जतन होतील. फक्त चाचणीसाठी माहिती भरा.|Records aur bill photos cloud mein save honge. Sirf test data daalein.
+Transactions include item and price snapshots.|लेनदेन में सामान और उसकी कीमत दर्ज होती है।|व्यवहारात वस्तू आणि किंमत नोंदवली जाते.|Har entry mein item aur uski price save hoti hai.
 `.trim().split('\n')
 const dict=new Map<string,[string,string,string]>()
 for(const row of entries){const [key,hi,mr,hinglish]=row.split('|');if(key&&hi&&mr)dict.set(key,[hi,mr,hinglish||key])}

@@ -5,7 +5,8 @@ import {PageHeader,Panel,Stat,Notice,Empty,SearchBox,ExportButton} from './compo
 import {useBusiness,isoDate,money,csvExport} from './store'
 import {useT} from './i18n'
 import {categories,historyRows,historySummary,inRange,validRange,routeCategory,type DateRange,type FileMeta,type HistoryCategory,type HistoryRow} from './history'
-import {getBillFile,listBillFiles} from './files'
+import {usePhotos} from './workspaceCloud'
+import {getBillFile as getLocal,listBillFiles as listLocal} from './files'
 import {saveDownload} from './Exports'
 import {totals} from './business'
 
@@ -21,6 +22,7 @@ function initialRange():DateRange{
 function displayDate(date:string){return new Date(date+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}
 function Detail({row}:{row:HistoryRow}){
  const t=useT(),[error,setError]=useState('')
+ const getBillFile=usePhotos()?.get??getLocal
  async function download(){
   try{const f=await getBillFile(row.fileId!);if(!f)throw Error('The original image is no longer stored.');saveDownload(f.blob,f.name);setError('')}catch(e){setError(String(e instanceof Error?e.message:e))}
  }
@@ -37,6 +39,7 @@ export function History(){
  const cat=categories.includes(params.get('category') as HistoryCategory)?params.get('category') as HistoryCategory:'All'
  const back=params.get('back')||'/dashboard'
  const [range,setRange]=useState(initialRange),[single,setSingle]=useState(()=>initialRange().from===initialRange().to&&!!initialRange().from),[query,setQuery]=useState(''),[files,setFiles]=useState<FileMeta[]>([]),[fileError,setFileError]=useState(false),[expanded,setExpanded]=useState(''),[limit,setLimit]=useState(50)
+ const listBillFiles=usePhotos()?.list??listLocal
  useEffect(()=>{let alive=true;listBillFiles().then(items=>{if(alive)setFiles(items.map(f=>({id:f.id,name:f.name,date:new Date(f.created).toLocaleDateString('sv-SE')})))}).catch(()=>{if(alive)setFileError(true)});return()=>{alive=false}},[])
  useEffect(()=>{try{sessionStorage.setItem('dm-history-range',JSON.stringify(range))}catch{};setLimit(50);setExpanded('')},[range.from,range.to,cat,query])
  const all=useMemo(()=>historyRows(data,files),[data,files])

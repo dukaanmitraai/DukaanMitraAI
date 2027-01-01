@@ -79,7 +79,7 @@ function CloudAccount({user}:{user:User}){
      const payload=Object.fromEntries(Object.entries(form).map(([k,v])=>[k,v.trim()])) as CloudProfile
      const query=existing?cloudClient!.from('dm_customer_profiles').update(payload).eq('user_id',user.id):cloudClient!.from('dm_customer_profiles').insert({...payload,user_id:user.id})
      const {data,error}=await query.select(PROFILE_FIELDS).single();if(error||!data)throw Error('save failed')
-     setForm(data as CloudProfile);setExisting(true);setSaved(true)
+     setForm(data as CloudProfile);setExisting(true);setSaved(true);window.location.reload()
    }catch{setError('Could not save cloud profile. Please try again.')}finally{setBusy(false)}
  }
  async function signOut(){setBusy(true);try{const {error}=await cloudClient!.auth.signOut({scope:'local'});if(error)throw error}catch{setError('Could not sign out. Please try again.');setBusy(false)}}
@@ -87,7 +87,7 @@ function CloudAccount({user}:{user:User}){
  return <Panel title="Your cloud account" sub="Your verified sign-in and private business profile.">
   <div className="p-5 space-y-4">
    <div className="cloud-identity"><span className="stat-icon green"><ShieldCheck size={22}/></span><div className="min-w-0"><strong className="break-all">{user.email}</strong><small className="muted block">{t('Signed in with a verified account')}</small></div></div>
-   <Notice>{t('Cloud profile pilot only. Billing, stock, transactions, file backup and subscription payments are not connected to this account yet. Do not enter real accounting records in the local demo.')}</Notice>
+   <Notice>{t('Cloud pilot. Your records and bill photos will be stored in your account. Use test data only.')}</Notice>
    {loading?<p role="status">{t('Loading your cloud profile…')}</p>:<form className="space-y-3" onSubmit={save}>
      <div className="form-grid !p-0">
       <Field label="Business name"><input required maxLength={140} value={form.business_name} onChange={e=>text('business_name',e.target.value)}/></Field>
@@ -140,7 +140,7 @@ export function CloudSignIn(){
       <small className="muted">{t('Google or email confirms your account, not your mobile number. No SMS is sent.')}</small>
     </div>
   </Panel>}
-  <Panel title="Explore without signing in"><div className="p-5 space-y-3"><p className="muted">{t('Use fictional demo data only. Your local demo is not synced to a cloud account.')}</p><button className="btn secondary w-full" onClick={()=>{localStorage.removeItem('dukaanmitra-local-signed-out');navigate('/dashboard')}}><UserRound size={17}/>{t('Resume local demo')}</button><Link to="/start" className="btn secondary w-full"><Store size={17}/>{t('Set up business profile')}</Link></div></Panel>
+  {!user&&<Panel title="Explore without signing in"><div className="p-5 space-y-3"><p className="muted">{t('Use fictional demo data only. Your local demo is not synced to a cloud account.')}</p><button className="btn secondary w-full" onClick={()=>{localStorage.removeItem('dukaanmitra-local-signed-out');navigate('/dashboard')}}><UserRound size={17}/>{t('Resume local demo')}</button><Link to="/start" className="btn secondary w-full"><Store size={17}/>{t('Set up business profile')}</Link></div></Panel>}
   <SupportContact/>
  </div></div>
 }
